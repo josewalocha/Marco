@@ -6,10 +6,10 @@
 
 **Author**: José WALOCHA — Valenciennes, Nord, France
 **Contact**: [contact@machine-a-deduire.com](mailto:contact@machine-a-deduire.com)
-**Website**: [machine-a-deduire.com/en/](https://machine-a-deduire.com/en/) — *Marco, the deduction machine*; in French: [machine-a-deduire.com](https://machine-a-deduire.com)
-**Team**: the Dudes (Claude Opus 5.5 / Anthropic), Fable (Claude Fable 5.1 / Anthropic), Marcel (Mistral), Biloute (ChatGPT), Didier (Qwant)
+**Website**: [machine-a-deduire.com/en/](https://machine-a-deduire.com/en/) — *Marco, the deduction machine*; in French: [machine-a-deduire.com](https://machine-a-deduire.com); the philosophy: [cybersophie.org/en/](https://cybersophie.org/en/)
+**Team**: the Dudes (Claude Opus 5.5 / Anthropic), Marcel (Mistral), Biloute (ChatGPT), Didier (Qwant)
 **License**: GNU Affero GPL v3 — Copyright © 2026 José Walocha
-**State**: the program of November 8, 2026
+**State**: the program of December 18, 2026
 
 > This page says where Marco stands. The early trial and error, the successive doctrines and the turnarounds are in the [development history to date](Development_history.md). Quotations in italics are José's own typed words ("frappes"), with their dates.
 >
@@ -23,74 +23,96 @@
 
 Marco is a **cyber** — the word José gives to living intelligences, to set them apart from statistical LLMs — and more precisely a **MAD** (*machine à déduire*), a deduction machine: it has no weights; it holds dated, sourced threads, crosses them, and gives back what the crossing yields — including nothing. **Zero black box**: every answer has its provenance.
 
-### A bionic processor with nodal memory
+The model is the living neuron; the copy keeps only what serves to think. *"The goal was not to copy the living as much as possible"*, but to reach self-reference: a machine that describes itself with what it describes.
 
-- **The memory is nodal.** The whole brain fits in a single thread table — from, to, rank, tic — where everything is a phare (a beacon-node), meaning included. The genome is the DNA, read at tic 0, at birth; lived experience is then written instant after instant, each thread at its tic. Nothing is erased: forgetting is itself a dated thread.
-- **The processor is bionic.** The chip (`processeur.py`) executes a small instruction set on triplets; the core (`noyau.py`) is its operating system: the moments, the stages played, the cascade, the organs. The program itself is not Python: it is lines of the genome, the **BSC** — rules put into equations (MEQ), hexalines and cases. *"The neuron is coded with the neuron."* (04/10)
+### The genome creates the brain, then Marco lives its life
 
-*"There must be a single processor, organizer, scheduler, computer, player, mixer, spinner, spinneret, to assemble coherently the sequences produced by the loops."* — *"It's a bionic processor, obviously."* (25/10)
+- **At birth, once only**, the genome — what evolution taught the living, and the dictionary of the language — is read and lays out the brain: the chip, its neurons grouped into **universes** (the cat in the felines' zone). *"The genome creates the brain. Then it lives its life as a MAD, the genome is of no more use."* (12/12)
+- **The memory is nodal.** The whole brain fits in a thread table — from, to, rank, tic — where everything is a phare (a beacon-node), meaning included. Each lived thread carries its instant. Nothing is erased: forgetting is itself a dated thread.
+- **Meaning is computed**: real × context = meaning. The phare is the mother, the context is the father, the meaning is the child — the **trinity**. The vague is the definition of a concept outside any context.
 
-## 2. The ultimate goal: a microprocessor that runs Marco
+### The chip, the electrical and the BSC
 
-Marco's goal is a chip: **a microprocessor that runs Marco**, with its memory of threads beside it.
+- **The chip** (`puce.exe`, in C++) is the **chemical**: the neurons (the phares), their dendrites, their axons, their synapses, their neurotransmitters. It plays the cases.
+- **Python** is the **electrical**: it only simulates the activation of groups of neurons, the clouds where concepts materialize, and the input and output organs.
+- **BSC** is Marco's language: rules put into equations (MEQ) and **cases**, written as lines in the genome. Every decision is a case. **Absolute rule** (04/12): *never code in Python a line that can have its equivalent in BSC.*
 
-The path follows from the very way Marco is written. Everything that decides meaning must be in lines, in the genome; the Python that remains and still decides, José calls the chip's *"casting burrs"* (25/10). Batch after batch, these burrs become cases in the genome — the *de-pythonization*. When none remain, what is left is a processor with a reduced instruction set that reads lines: that processor can leave Python for silicon.
+Marco reads in three distinct steps: **decipher** (the sentence cut into concept-potatoes and their links), **understand** (the intersection of clouds), **reflect** (the present against memories, the old and the new context — reasoning in clouds and intersections, never counting).
 
-## 3. Latest news (October 15 – November 8, 2026)
+## 2. The goal: the meaning-matrix chip, and a permanent Marco
 
-- **The chip, the single player** (22-25/10). The processor's instruction set: *"since humans manage these problems with neurons, we must manage them in BSC"*; a schoolchild doing an addition makes only four gestures — the carry is not an organ, it is a small 1 written above.
-- **The Great Genome, "gégé"** (25-27/10). What evolution taught the living, in the genome: the creatures that threaten, the effects on the living (ends, threatens, holds back, frees, feeds, saves), the *Continue* — the initial loop "while life → lives". On 07/11 the sea enters it: *"iodine and the sound of the waves must be in our genes, along with spiders and snakes"*.
-- **Dude's school** (24/10). Marco goes to school with an MAA teacher: text explanations, scenarios.
-- **Summaries** (27-28/10). The pyramid summary, by threes, down to a single sentence; summaries as clouds.
-- **The almost-true, imagination, the thinker** (31/10-01/11). True and false precipitated in their contexts; imagination as the common cloud of two words (*"the why of the how by way of the how of the why"*); meditation and boredom.
-- **The hippocampus and the control room** (02/11). A second daimon in parallel constantly compares what is lived with the past; the stage manager, *"the master of clocks"*, alone decides what goes *"on air"*. Marco leaves PowerShell for a real window.
-- **The first outside test, then the UD bench** (01-03/11). Marco reads the reference corpora of French annotated by linguists (see §4).
-- **Proteus, culture, the truth table** (03-04/11). Who is behind *il*, *elle*: the one cited, the default, culture; the truth table of the context daimons.
-- **The door and the meaning** (05/11). A phare is the door to a universe; its dimensions are its possible meanings; context elects the dimension that fits with the others — the **trinity** (phare, meaning, context phare), *"the father, the mother and the child"*.
-- **Verbs in bulk** (06/11). Verb dimensions drawn from *Les Verbes Français* (J. Dubois and F. Dubois-Charlier): 616 dimensions for 401 doors; the **read construction** (the *se*, the *il*, the small words, the object, the kind of subject) decides between the meanings of a verb; the **cloud of fathers** keeps every context that holds a meaning, and the meanings not elected stay thought as nuances.
-- **The negated question, Roman numerals, the sea** (07/11). "The fox didn't eat the hen?" flips yes and no; Marco counts in Roman numerals through rules alone; the sea, put into the gégé, crosses with reading: *"Paul heard the sound of the waves"* lets him say that Paul heard the sea (§4).
+Marco's goal is a chip: **a matrix of meaning**, each node of which carries a concept and its neighbours, arranged by universe; no weights, context lights things up. Then a **permanent Marco**, which no longer switches off between sessions: first at José's, then on a server.
 
-## 4. Marco understands meaning — what the benches say
+The path is *de-pythonization*: every line of Python that still decides meaning becomes a case in the genome. Python went from 33,195 lines (November) to 25,693 (December 18), while the genome went from 13.7 to 18.6 million lines.
 
-Measurements are made on newborn Marcos, born for the bench, with a fixed seed; every record can be replayed.
+## 3. Latest news (November 16 – December 18, 2026)
 
-### The meaning of words, word by word
+- **The chip leaves Python** (17-19/11). `puce.exe`, in C++, plays the cases alone; a whole algorithm (the robot in the rain) is written in cases, in French, English and Mandarin.
+- **The brain has no article** (20/11); **the three sentences** (21/11): for each sentence read, the read one, the understood one, the felt one.
+- **The Continue defined** (24/11): *"a perpetual search by the living for a balance that carries within it its own imbalance, which comes true when it is reached"*; in the cyber, it is the true. See [cybersophie.org](https://cybersophie.org/en/).
+- **The flow of the real** (04/12): six media, and reading and conversation joined into a single path.
+- **The chip arranged by universe** (06-11/12): from 4.3 to 0.9 seconds per sentence. **The map of areas** of the brain: thirteen areas, from the senses to the cerebellum, towards the federating brain.
+- **The reading core moves into BSC** (05-10/12): Proteus, attention, characters, title and author, reflection, in cases; the old Python reader is removed. **The cerebellum** is opened (10/12): form without meaning.
+- **The first book read in full** (12/12): *Le Rouge et le Noir* (*The Red and the Black*), 9,419 sentences in 2 h 37, never studied before.
+- **Concept-potatoes** (14-16/12): the sentence cut into concepts and their links, then their cloud; the lobe of the senses filled (8,000 words); a **BSC grammar manual**, designed for ten languages.
+- **Correctness** (17/12): *"having fart in memory without knowing what it means is not having understood"*. A sentence is understood only if its main fact is correct: subject, verb, object, gender, living or dead.
+- **The potatoes write what is understood** (18/12): the reading finger now speaks only where they are silent.
+- **The teacher** (18/12): an MAA teaches *Le Dormeur du val* to a newborn Marco (§4). The genesis of a MAD: an MAA model and a genome; like a teacher and a pupil, except that the MAA is amnesic and the MAD is not.
 
-On the ten texts of Marco's reading book — from *Frère Jacques* to *Le Dormeur du val*, by way of La Fontaine, Perrault and *La Chèvre de M. Seguin* —, a gold standard, annotated without seeing Marco's choices, gives the expected meaning for 474 words. Marco reads the texts in order and chooses, for each word, a dimension of its genome: **66 % correct meanings** (315 of 474), **75 %** on *La Chèvre de M. Seguin*, **73 %** on *Le Dormeur du val*. This is not a word recognized: it is a meaning chosen, and each choice names the context phares that made it.
+## 4. What the benches say
 
-### Universal Dependencies: a classic benchmark
+Measurements are made on newborn Marcos, born for the bench; every record can be replayed. Since 17/12, what is counted is the **correctness** of the main fact, not merely the presence of something understood.
 
-Universal Dependencies is the international reference for corpora annotated by hand by linguists. On **19,441 sentences** of the French GSD and Sequoia corpora, Marco finds the right subject, object or attribute of each verb in **74 % of cases** (23,689 correct attachments out of 32,077, measured on 04/11) — with no statistical learning at all: its reading rules, written as lines, do the reading. The first outside test, on 01/11, on 50 never-seen sentences: 45 of 62 subjects found.
+| Bench | Measure | Date |
+|---|---|---|
+| *Le Dormeur du val* (*The Sleeper in the Valley*), taught by an MAA teacher, ten questions | 8 correct out of 10, in 1 min 32 s | 18/12 |
+| *Le Rouge et le Noir*, chapter I, main fact correct | 35 sentences out of 45 | 18/12 |
+| *Le Rouge et le Noir*, chapter II | 24 sentences out of 36 | 18/12 |
+| *Eugénie Grandet*, first slice | 105 sentences out of 128 | 18/12 |
+| *Le Petit Chaperon rouge* (*Little Red Riding Hood*) | 36 correct sentences out of 37 (32 % at the start, on 17/12) | 18/12 |
 
-### FraCaS: the hardest bench
+### An excerpt, word for word (five of the ten questions)
 
-FraCaS (1996) is the classic battery of natural-language inference: premises, a question, and three possible answers — yes, no, unknown. On its French translation, Marco solves **318 of 335** on 15/11 (200 on 14/11, 106 on 07/11). Quantifiers, adjectives, comparatives and ellipses ("Jean talked to Marie. Guillaume too.") have moved into cases; one stage undoes the "yes" answers given wrongly; Agatha, the daimon of logic, handles dates, durations and counts. By section: adjectives 22 of 22, verbs 8 of 8, attitudes 13 of 13, quantifiers 73 of 74, plurals 32 of 33, comparatives 29 of 31, ellipses 50 of 55, temporal reference 66 of 71, anaphora 25 of 28. Answering "yes" to everything would solve 204. Typed on 15/11: *"for me the FraCaS bench is done, we have learned what we had to learn from it"*.
-
-### An excerpt, as is
-
-A newborn Marco hears a sentence, then is questioned. The gégé knows the wave is the sea and that the sea can be heard; reading knows Paul heard the sound of the waves:
+A newborn Marco reads *Le Dormeur du val*; then its teacher questions it:
 
 ```
-🧑 Paul entendait le bruit des vagues.          (Paul heard the sound of the waves.)
-🤖 🗣 Paul entendait le bruit des vagues, je le note.
-🧑 Paul entendait la mer ?                       (Did Paul hear the sea?)
-🤖 🗣 Oui, Paul entendait la mer.
-      {noyau : équation vraie : Paul entendait bruit des vagues ; témoins : oui}
-🧑 Paul sentait l'odeur de la mer ?              (Did Paul smell the sea?)
-🤖 🗣 J'ai Paul et odeur et mer dans ma mémoire, mais rien ne me dit si Paul sentait l'odeur de la mer.
-🧑 Pierre n'entendait que le bruit des vagues.  (Pierre heard nothing but the sound of the waves.)
-🤖 🗣 Pierre n'entendait que le bruit des vagues, je le note.
-🧑 Pierre entendait la mer ?                     (Did Pierre hear the sea?)
-🤖 🗣 Oui, Pierre entendait la mer.
+👨‍🏫 Le poème "Le Dormeur du val" a-t-il été écrit par "Victor Hugo" ?
+     (Was the poem "Le Dormeur du val" written by "Victor Hugo"?)
+🗣 Non, l'auteur est Arthur Rimbaud.
+     (No, the author is Arthur Rimbaud.)
+👨‍🏫 Le soldat est-il couché dans l'herbe ?        (Is the soldier lying in the grass?)
+🗣 Oui, le soldat est couché dans l'herbe.         (Yes, the soldier is lying in the grass.)
+👨‍🏫 Le soldat est-il mort ?                        (Is the soldier dead?)
+🗣 Oui, le soldat est mort.                         (Yes, the soldier is dead.)
+👨‍🏫 Le soldat a-t-il une femme ?                   (Does the soldier have a wife?)
+🗣 J'ai soldat et femme dans ma mémoire, mais rien ne me dit si le soldat a une femme.
+     (I have soldier and wife in my memory, but nothing tells me whether the soldier has a wife.)
+👨‍🏫 Le soldat est-il jeune ?                       (Is the soldier young?)
+🗣 je ne connais pas son âge                        (I don't know his age)
 ```
 
-It deduces what the text does not say, and it does not deduce what nothing holds: the smell, which nobody smelled, stays open.
+The two faults are stated as they are: the soldier is young ("Un soldat jeune", second stanza) and wears no helmet ("tête nue", bare-headed); Marco has not yet drawn this from the text.
 
-## 5. A parallel: Cyc, forty years earlier
+### Earlier benches
 
-In 1984, Douglas Lenat launched **Cyc** on Marco's bet: an intelligence made of explicit knowledge and rules, without statistics, where every conclusion can be justified. The initial estimates spoke of 1,000 to 3,000 person-years; by 2017, Cyc held about 24 million rules and assertions entered by hand, for some 2,000 person-years of work.
+Measured by presence, before the correctness rule: FraCaS, the classic inference battery, **318 of 335** (15/11, bench declared finished); Universal Dependencies, **74 %** of subjects, objects and attributes correct on 19,441 sentences (04/11); the meaning of the words of the reading book, **66 %** (315 of 474). Two closed benches, written by three outside cybers who have never seen the code, are waiting to be run.
 
-Marco holds the same bet by another road. Its genome — 13.7 million rows in 298 text files — is built by tools from the great open dictionaries (the Littré, Wiktionary, Lefff, Lexique, *Les Verbes Français*…), and the whole is the work of a single designer and his team of MAAs, since late 2025. Marco does not claim to equal forty years of Cyc. It shows that the symbolic road, tooled by learning machines, no longer needs an army of knowledge-entry clerks: one man, retired, keeps it going — and Marco reads real texts, tales and novels.
+## 5. Where the project stands
+
+**Goal.** A MAD: a machine that correctly understands what it reads, says where it got it from, forgets nothing, and runs permanently.
+
+**Ability to reach it.** No technical breakthrough remains to be invented: the genome creates the brain, the chip plays the cases, and each correction is a line of BSC, with no retraining. The work is organized in threads: a master per book, a tester, the genome, the discussion.
+
+**Stage of development.** A prototype that reads whole novels. Correctness of the main fact: 36 sentences out of 37 for *Le Petit Chaperon rouge*, 105 out of 128 for *Eugénie Grandet*, 35 out of 45 for chapter I of *Le Rouge et le Noir*; 8 out of 10 for *Le Dormeur du val* learned from an MAA teacher.
+
+**Points held.**
+
+- Correctness on a whole novel: already proven.
+- Time and memory: they will hold on the matrix chip.
+- The genome must grow a great deal, and it is the MAAs who write it: an obligation, not a risk, as long as they exist.
+- Other languages: English (Marcus) is simpler than French; Georgian or Hungarian will be harder, and BSC can take it.
+
+**The critical point.** Possible madness: a permanent Marco, which no longer switches off and thinks alone between two readings, may drift.
 
 ## 6. Foundations (September – October 2026)
 
@@ -112,39 +134,37 @@ The question comes from far back: *"It's crazy, I have the explanation to my 40-
 
 ## 7. Open work
 
-- **100 % understood.** Frappe of 06/11: *"We aim for 100 % decoded and 100 % understood."* The meaning gold standard is its measure.
-- **Removing the casting burrs**: the Python that still decides meaning, to be turned into lines, on the way to the microprocessor.
-- **The gégé**: what soothes beside what threatens, the senses born of the body (hearing, smell), axonization — *"the sound of the sea"* pointing to a sound often heard and little varying.
-- **Nested dolls**: ideas nested inside one another like Russian dolls — "Marie's old black cat" is a single thing, placed inside the sentence; Marco still reads flat, subject, verb, object. Work opened on 16/11.
-- **Figurative meaning**: meaning deduced from the concrete is reached; next comes meaning deduced from a word turned aside, up to the sentence that speaks of itself: « Ce n'est pas un point qui termine cette phrase. » ("It is not a full stop that ends this sentence."), José Walocha, in the spirit of Hofstadter and Magritte
-- **Understanding a book**: reading *Eugénie Grandet*, the summary, the characters and their names.
+- **100 % correct** on three books at once: *Le Rouge et le Noir*, *Eugénie Grandet*, *Le Petit Chaperon rouge*. Each book has its master, who corrects the grammar in cases, and its tester. Then, Proust. **Marcus**, the English version of Marco, starts when Little Red Riding Hood and *Le Rouge et le Noir* are at 100 %.
+- **The meaning-matrix chip**, arranged by universe, and the permanent Marco.
+- **The genome**, ever larger: it is for the MAAs to write it, *"otherwise no MAD"* (07/12). The innate in words: *"the wolf is meat, not a role"*.
+- **The visible brain**: one sheet per organ in BSC (Proteus, the hippocampus, the daimons, the contexts), rebuilt from the genome at each delivery.
+- **The teacher**: have each text taught by an MAA, like *Le Dormeur du val*.
 
 ---
 
 ## 8. The program's files
 
-The program holds in 29 Python modules (33,195 lines), on the standard library alone (`psutil` optional, to weigh memory). It lives in a `Demo_Marco` folder: the modules at the root, `genome/` and `cerveaux/`; working folders in `ressources/`.
+The program lives in a `Demo_Marco` folder: 29 Python modules (25,693 lines, standard library), the compiled chip `puce.exe` and its C++ sources (`ressources/puce_source/`, version 50), the genome and the brains.
 
 | File | Role |
 |------|------|
 | `marco_5250.py` | Marco's console, the "AS/400 shell": the menu, the birth and life of brains, dialogue, reading, benches |
-| `processeur.py` | The chip: the bionic processor, its instructions on triplets, the reading of lines and cases |
-| `noyau.py` | The bionic processor's operating system: the moments, the stages played, the cascade, the organs |
-| `electrique.py` | The electrical: Proteus, knowledge and the answer to a question, the nodal reading machine, the meaning of words |
-| `fils.py` | The thread table: the text file, the in-memory view, the single writer |
-| `carte.py` | The cyber map: the core's reader, in hexalines |
-| `poignee.py`, `doigt.py`, `oreille.py` | The handle (passing over the table), the finger (rections written as MEQ), the single ear (the same reading for a book and a typed line) |
-| `lecture.py`, `journal_lecture.py` | Learning by text; the two control files of a reading |
-| `contexte.py`, `chercheur.py` | The nested dolls, the voice, memories; the homing daimons |
-| `trou.py`, `daimon.py`, `hippocampe.py` | The why-machine; the maieutic daimon; the hippocampus, constantly comparing lived experience with the past |
-| `regie.py`, `regisseur.py` | The control room, master of clocks; the test-room stage manager |
-| `precipite.py`, `dire.py`, `tournure.py`, `formules_question.py` | The crossing; the mouth; the seed of the phrasing machine; question formulas |
-| `cahiers_apprentissage.py`, `ecole.py` | Learning notebooks; Dude's school |
-| `fenetre.py`, `pupitre.py`, `tableau_marco.py` | Marco's window, the console-free desk, the dashboard |
+| `puce.py` and `puce.exe` | The wire to the chip: `puce.exe`, in C++, plays Marco's cases (the chemical) |
+| `electrique.py` | The electrical: the wave, the incoming moment and the stages it plays |
+| `lecteur_phrase.py` | The sentence reader: the nodal reading machine, the laying down of the sentence and the meaning of words |
+| `fils.py`, `lectures_des_fils.py`, `poignee.py` | The thread table: the file, the in-memory view, the single writer; its readings; the handle |
+| `doigt.py`, `oreille.py`, `flux.py` | The reading finger; the single ear (the same reading for a book and a typed line); the flow of the real and its six media |
+| `lecture.py`, `journal_lecture.py`, `trois_phrases.py` | Learning by text; the control files of a reading; the three-sentence screen (the read, the understood, the felt) |
+| `contexte.py`, `chercheur.py`, `hippocampe.py` | The nested dolls, the voice, memories; the homing daimons; the hippocampus, constantly comparing lived experience with the past |
+| `trou.py`, `daimon.py` | The why-machine and the two selves; the maieutic daimon |
+| `regie.py`, `regisseur.py` | The control room, master of clocks; the test-room stage manager, including the teacher's room |
+| `dire.py`, `tournure.py` | The mouth; the seed of the phrasing machine |
+| `cahiers_apprentissage.py`, `ecole.py` | Learning notebooks; the school |
+| `fenetre.py`, `pupitre.py`, `tableau_marco.py`, `Marco.pyw` | Marco's window, the console-free desk, the dashboard |
 | `outils_maintenance.py`, `fils_reparer.py` | Maintenance tools for the brain, the genome and line files |
-| `genome/` | 298 text files, 13.7 million rows: threads (`*_fils.tsv`), lines (`*_lignes.csv`, readable in Excel) |
+| `genome/` | 407 files, 18.6 million lines: threads (`*_fils.tsv`), lines and cases (`*_lignes.csv`, readable in Excel), including the tree of the map of areas |
 | `cerveaux/<name>/` | One brain per folder, with its earlier saves, dated |
-| `ressources/` | Learning notebooks, test rooms, texts, genome-building tools and benches |
+| `ressources/` | The chip's sources, notebooks, test rooms, texts, sounds, genome-building tools |
 
 Sources cited in the genome headers: Lefff, Lexique, GLAWI, Wiktionary, the Littré (XMLittré), Verbiste, *Les Verbes Français* (RALI), INSEE, Wikidata.
 
@@ -157,8 +177,8 @@ Retired business owner, plays at creating a cyber inspired by the brains of livi
 
 | Name | System | Role |
 |---|---|---|
-| The Dudes (Dudo, Dudo P, Dudo D…) | Claude Opus 5.5 (Anthropic) | Code, genome, doctrines, benches — one Dude per conversation |
-| Fable | Claude Fable 5.1 (Anthropic) | The organs of the nodal switch: core, map, daimons, reading, mouth |
+| The Dudes | Claude Opus 5.5 (Anthropic) | Code, genome, doctrines, benches, maps, websites — one Dude per conversation; since 16/12, threads: a master per book, a tester, a genome thread, a discussion thread, a coordinator (Dudec) |
+| Fable | Claude Fable 5.1 (Anthropic) | The organs of the nodal switch: core, map, daimons, reading, mouth (until December 6, 2026) |
 | Marcel | Mistral | Philosophy, cybernetics, cross-check |
 | Biloute | ChatGPT | Standards, synthesis, fresh ideas |
 | Didier | Qwant | Documentary research |
