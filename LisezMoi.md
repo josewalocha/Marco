@@ -69,7 +69,7 @@ Les mesures sont faites sur des Marco neufs, nés pour le banc ; chaque relevé 
 | *Le Rouge et le Noir*, chapitre I, fait principal juste | 35 phrases sur 45 | 18/12 |
 | *Le Rouge et le Noir*, chapitre II | 24 phrases sur 36 | 18/12 |
 | *Eugénie Grandet*, première tranche | 105 phrases sur 128 | 18/12 |
-| *Le Petit Chaperon rouge* | 28 phrases justes sur 37 (32 % au départ) | 17/12 |
+| *Le Petit Chaperon rouge* | 36 phrases justes sur 37 (32 % au départ, le 17/12) | 18/12 |
 
 ### Un extrait, mot pour mot (cinq des dix questions)
 
