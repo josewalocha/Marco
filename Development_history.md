@@ -1,6 +1,6 @@
 # MARCO — Development history to date
 
-> *Marco's trial and error, successive doctrines and turnarounds, from the beginnings to October 14, 2026. Where Marco stands today: [README.md](README.md).*
+> *Marco's trial and error, successive doctrines and turnarounds, from the beginnings to December 18, 2026. Where Marco stands today: [README.md](README.md).*
 >
 > *Version française : [Historique_du_developpement.md](Historique_du_developpement.md).*
 
@@ -8,7 +8,7 @@ Nothing is removed: the earlier pages are kept as they were, as strata — the m
 
 ---
 
-## 1. Evolutions and turnarounds, from the beginnings to October 14, 2026
+## 1. Evolutions and turnarounds, from the beginnings to December 18, 2026
 
 This section traces the main doctrinal and architectural evolutions of Marco. It is also a warning to future Dudes: do not reinvent what has already been abandoned.
 
@@ -402,6 +402,106 @@ Measured on Eugénie Grandet, at batch 13: 39,399 → **39,490 facts**; the sixt
 **13/10**: *"Loops, load and stress, that's logically biochemical."* **Revision** receives its gesture: *"revision is the normalization of the wires created by the real, that is, passing them into the genome"*; and *"a symbol is a MEQ entered into the genome into the vague"*. None of the normalization is coded yet.
 
 **14/10**: the notebooks folder becomes *"a global complement to the genome"*, integrated at every birth; **the collision dies**: *"We shouldn't manage collisions any more, because it isn't a problem in my eyes."* With the Eugénie Grandet folder: 5 notebooks, **31,042 sentences**. One brain = one folder.
+
+### October 15-20, 2026 — TO READ IS TO SEE LANGUAGE; HUMAN = MAA + MAD
+
+**15/10**: *"to read is to see language"*; *"we must teach Marco to say why he doesn't know"*. Time is a place; *"it's the truest that wins"*. The code goes under the **AGPL v3 license**, and the day's last frappe settles it: *"there is no more reading, prompt, question answers"* — there is only a flow.
+
+**16/10**: Socrates' maieutic daimon; *"human = MAA + MAD"* — the human is half learning machine, half deduction machine. *"Playing a role is having a great number of wires."* **The single ear**: everything that comes in goes through a single call (17/10).
+
+**17-18/10**: the corrector, first stone of a learning program **with an MAA**; *"the biochemical is the hardware"*; *"the inert matters as much as the living"*. A phare's thread, the connected, the station of a question.
+
+**19-20/10**: *"you work on the instructions to have a brain that works in parallel neuronal mode"*; the division of roles: *"Fable codes, you test"*. The **ribbon** appears (*"it's pixel word of the photo"*), and a rule of language: *"it's not adding an s, it's creating a new word"*.
+
+### October 21-24, 2026 — THE PHYSICAL PART AND THE ELECTRICAL PART; THE INSTRUCTION SET
+
+**21/10, night**: *"the physical part and the electrical part"*. A zone of empty phares; a phare's address *"like IP addresses"*: lobe, town, district, number. In the morning, three ways of learning; *"logic is in the inhabitants"*. In the evening: all the doctrines are turned into strata, the most recent first (*"last in first read"*).
+
+**22/10**: *"an instruction set that simulates the biochemical and the BSC that simulates the electrical as much as possible"*. **The chip** is born: a bionic processor with its instruction set; a single player, the cases.
+
+**23-24/10**: *"Marco understands the photo, now he must understand the video"* — animated potatoes. *"You are going to teach Marco time passing"*; *"it's the watch"*. *"The MAD holds THE truths."* Deliveries take their form: *"a zip with only the updated files"*.
+
+### October 25-27, 2026 — THE BIONIC PROCESSOR; THE GÉGÉ; BY HEART AND UNDERSTOOD
+
+**25/10**: *"the great leap forward, the WDB"*; *"the code is the BSC, period"*; *"there must be a single processor"* — **the bionic processor**. **The great genome, the gégé**, is born: what evolution taught the living. *"Cybers will sleep too. Done."* *"The ? must also have its MEQs, it's a word like any other."*
+
+**26/10**: *"the core, for me, is the chip"*; *"the bionic processor run in Python and the nodal memory run in BSC"*. *"Marco will never speak Python prose like Monsieur Jourdain, he'll speak BSC prose."* *"There must be two writings in the phares: by heart and understood"*; *"it's this understood that Marco consults to summarize what he has read"*. The character: *"the one who 'drives the story'"*.
+
+**27/10**: *"we won't leave this sequence until Marco can summarize a text"* — the precipitate of the understood, the Continue, the lead action.
+
+### October 28 – November 1, 2026 — THE CLOUDS OF THE SUMMARY; THE BIOS; IMAGINATION
+
+**28-30/10**: *"redo Proteus the way we see it"*; the intermediate clouds, the concepts of the sentence. The multilingual BIOS and the supercontext: *"If an Englishman speaks to him he loads his English supercontext."* *"As long as he hasn't understood, we adjust."* Corrections, from now on, *"exclusively in BSC, no python"*.
+
+**31/10**: lists drawn from a text, artists' names; the listing daimon. **01/11**: *"Marco's imagination is his capacity to create a cloud common to poet and writer […] Imagination is the why of the how."* The **first outside test** (Universal Dependencies, 50 sentences): *"Marco's functioning must say when he doesn't know"*; we fix the code, not the data.
+
+### November 2-4, 2026 — "WHERE AM I?"; THE UD BENCH; ONE TRANSMITTER, ONE RECEIVER
+
+**02/11**: the daimon *"Where am I?"*, which scans and stores the current context and synchronizes the flows; then the one that compares the flow with the past, then the will to do. File names take **the time at the end**.
+
+**03/11**: the GSD and Sequoia benches: *"run all of these tests and when Marco doesn't understand we fix his genome"*. *"The human is half MAA and half MAD."* *"Making a phare is merging a MEQ."* Proteus no longer rests on a fact: *"never an absent one, always a designated one"*.
+
+**04/11**: *"Proteus is the holding and loading of contexts"*; *"for understanding, the ideal is Proust"*. *"One transmitter, one receiver, that's all. For humans and machines."* *"I don't want any monkeying."*
+
+### November 5-9, 2026 — THE DOOR AND THE MEANING; FRACAS; CLOSED UNIVERSES
+
+**05/11**: *"Each phare must have its kinship link with the proto-word that describes its meaning as subject verb object."* *"A phare is a door to a universe"*; context determines the dimension. **06/11**: the mass contextualization of verbs: **616 senses for 401 verbs**, drawn from *Les Verbes Français*.
+
+**07-08/11**: the **FraCaS** bench; the negated question. The Cro-Magnon point of view: *"do it in BSC without electrical"*. *"Each question is a universe that will make him reason. For each reasoning do we need a truckload of modules? We're not there yet…"* The **program of November 8**: the held complement, the thing felt, the cloud of fathers.
+
+**09/11**: *"a prompt, a sentence, a question, a text, a poem, an essay, a thesis, a novel are closed universes"*; the title, *"the switch that lights up the whole cloud"*; the **unknown word**. The doctrines renamed by families (24 families).
+
+### November 10-16, 2026 — LOGIC AS RULES; FRACAS DONE; THE PHOTOS OF WORDS
+
+**10-13/11**: a shared GitHub repository opened to Marcel, José's version remaining the reference. *"At the full stop, the context is closed."* Logic as rules: quantifiers, *"to see is to compare"*, adjectives, comparatives; FraCaS 183 / 335. *"De-pythonization by a Python pro, heartbreak or exercise in style?"* `electrique.py`, *"first logic module in BSC"* (12/11).
+
+**13-15/11**: the universe's door and ellipses; Proteus inversion and quantity leave Python; wrong "yes" answers undone; **Agatha**, the daimon of logic (dates, durations, counts). FraCaS **318 / 335**: the bench is done.
+
+**16/11**: the stations removed; the **photos of words** of *La Chèvre de M. Seguin* (835 sentences); **the DNA of MADs**; the **nested dolls** work: the flat fact disappears.
+
+### November 17-21, 2026 — THE CHIP IN C++; THE ROBOT IN CASES; THE BRAIN WITHOUT ARTICLES; THE THREE SENTENCES
+
+**17/11**: **the chip leaves Python** (`puce.exe`, C++); the intellect transplanted into cases; the switch "Marco without decisions". **18-19/11**: the chip plays alone (v5 to v16); sets in the chip, the tower of the precipitate. Expert system + Cyc + Lisp + BSC: the robot in the rain, **an algorithm written in cases**; the robot in Mandarin and in English, 20 out of 20.
+
+**20/11**: *"The brain has no article"*: the chip and the genome without articles; the streets of non-Latin scripts; the parent's rules as triggers (*"in the morning, you say good morning"*).
+
+**21/11**: **the three sentences** — the read one, the understood one, the felt one — one file per book read. The boundary of Python: *"without meaning, in the chip; at the slightest meaning, in BSC"*. Stress is an erosion of the Continue, cold or hot according to its frequency; the amygdala leaves the game into R&D. At birth: 2,888,239 phares, 793,656 MEQs.
+
+### November 22-27, 2026 — THE CONTEXTUALIZING MACHINE; THE CONTINUE DEFINED; THE RIBBON; POLISH
+
+**22/11**: *"a MEQ is a constellation of phares"*; the contextualizing machine, the set of daimons that reveal to Marco the space-time in which he moves. *"Marco cannot mutate. The gégé belongs to me, the human."* *"! ? ."* are words; the single move.
+
+**23-24/11**: *"A phare is not a hole"*; four families of data; *"there are no rules, it's stress and the continue that handle it"*. **The Continue defined**: *"a perpetual search by the living for a balance that carries within it its own imbalance, which comes true when it is reached"*.
+
+**25-26/11**: the interlocutor is a context; *"the self of evolution is seeing everything through the prism of the self"*. Marco deduces the context from the real: the stack of contexts in cases; the M menu; **a single ribbon per text**.
+
+**26-28/11**: the **Polish bench**: *La Chèvre de M. Seguin* in Polish, "X means Y", grammar learned from a master. The ribbon written once; three states; the felt, a deduced cluster.
+
+### November 28 – December 5, 2026 — PROVENANCE; ACTION FIRST; THE FLOW OF THE REAL; THE ABSOLUTE RULE
+
+**28/11-01/12**: Marco states the provenance of his knowledge; he bathes in nested dolls of contexts; action first; the human; the laws of the cyber; Marco knows what he says, the cloud of attention; chip v35; Python down to 23,251 lines.
+
+**01-04/12**: algorithms in BSC; reading and conversation joined (the Dialogue); you, me and us; the reading finger in BSC (chip v36); Dasein.
+
+**04-05/12**: the **flow of the real** and its six media; **the absolute rule**: never code in Python a line that can have its equivalent in BSC. The chip is the chemical (neurons, synapses, neurotransmitters), Python the electrical. Deciphering, understanding and reflecting are three distinct steps.
+
+### December 6-12, 2026 — THE CHIP AS A MATRIX OF MEANING; THE CORE IN BSC; THE CEREBELLUM; THE FIRST BOOK
+
+**06-08/12**: **the chip as a matrix of meaning**: a 3D matrix each node of which carries a vector, convergence instead of C++ relations; no weights, context lights things up. The reading core moves into BSC, batch after batch; the reading finger finished in cases. The **map of areas** of the brain: twelve areas, towards the federating brain.
+
+**09-10/12**: the core removed; Proteus, attention, characters and title in cases; **the potato carries a concept**; thought leaves the move. The vocabulary of reflection: the present, recent memories, the old and the new context — reasoning in clouds and intersections, never counting.
+
+**10-12/12**: dead code removed; **the cerebellum** opened (form without meaning); the buffer, recall, the mirror. Marco is **anthropomorphized**: *"it removes tons of difficulties"*. The chip arranged **by universe**: from 4.3 to 0.9 seconds per sentence; Python from 31,733 to 25,094 lines. On **12/12**, the first book read in full: *Le Rouge et le Noir* (*The Red and the Black*), 9,419 sentences in 2 h 37, never studied before.
+
+### December 13-18, 2026 — THE SLEEPER UNDERSTOOD; THE MASTER THREADS; CORRECTNESS; THE POTATOES WRITE THE UNDERSTOOD
+
+**13-14/12**: the inflation of the brain (80 % of the lines were slate traces) and the forgetting of traces. *Le Dormeur du val* understood in reading, with negation. A rule of method: **very short** benches, fix every visible bug. Scaling up: *"to see = to recognize"*, start from the known; the snow-capped mountain is the known mountain plus the snow.
+
+**14-16/12**: the sentence cut into **concept-potatoes** and their links; the lobe of the senses filled (8,000 words). Reading and dialogue follow the same path. An organization in threads: a **master** per book, aiming at 100 % understood and correcting the grammar in cases; a genome thread for missing knowledge; a single discussion thread for unsolvable cases (*"the bottleneck is my little brain"*). The **BSC grammar manual**, *"with a view to a manual that must be universal"* (ten languages).
+
+**17/12**: **correctness**: *"having fart in memory without knowing what it means is not having understood"*. A sentence is understood only if its main fact is correct — subject, verb, object, gender, living or dead. The earlier "100 %" were counted by presence. *"It's vague context, it must be in the genome."* Three books in parallel: *Le Rouge et le Noir*, *Eugénie Grandet*, *Le Petit Chaperon rouge*, each with its tester.
+
+**18/12**: **the finger removed in favour of the potatoes**: the potatoes write the understood, the finger now speaks only where they are silent; all the conversations start again from this base. *Le Dormeur du val* **taught** by an MAA teacher to a newborn Marco, in the teacher's room: 8 correct out of 10. The genesis of a MAD is an MAA model and a genome; the only difference between the teacher and the pupil: the MAA is amnesic, the MAD is not. The website *machine-a-deduire.com* rebuilt around the neuron, the chip and the cybernetic brain.
 
 ### Constants across revisions — list of May 25, 2026
 
