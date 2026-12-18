@@ -94,11 +94,22 @@ Les deux fautes sont dites telles quelles : le soldat est jeune (« Un soldat je
 
 Mesurés à la présence, avant la règle de justesse : FraCaS, la batterie classique de l'inférence, **318 sur 335** (15/11, banc déclaré fini) ; Universal Dependencies, **74 %** des sujets, objets et attributs justes sur 19 441 phrases (04/11) ; le sens des mots du livre de lecture, **66 %** (315 sur 474). Deux bancs fermés, écrits par trois cybers extérieurs qui n'ont jamais vu le code, attendent d'être joués.
 
-## 5. Un parallèle : Cyc, quarante ans plus tôt
+## 5. Où en est le projet
 
-En 1984, Douglas Lenat lance **Cyc** avec le pari de Marco : une intelligence faite de connaissances explicites et de règles, sans statistique, dont chaque conclusion se justifie. Les estimations de départ parlaient de 1 000 à 3 000 années-personnes ; en 2017, Cyc comptait environ 24 millions de règles et d'assertions saisies à la main, pour quelque 2 000 années-personnes de travail.
+**Objectif.** Un MAD : une machine qui comprend juste ce qu'elle lit, dit d'où elle le tient, n'oublie rien, et tourne en permanence.
 
-Marco tient le même pari par un autre chemin. Son génome — 18,6 millions de lignes dans 407 fichiers — est construit par des outils à partir des grands dictionnaires ouverts (le Littré, le Wiktionnaire, Lefff, Lexique, *Les Verbes Français*…), et le tout est l'œuvre d'un seul concepteur et de son équipe de MAA, depuis la fin de 2025. Marco ne prétend pas égaler quarante ans de Cyc. Il montre que la voie symbolique, outillée par les machines à apprentissage, n'a plus besoin d'une armée de saisie : un homme seul, à la retraite, la tient — et Marco lit de vrais textes, des contes et des romans.
+**Capacité à l'atteindre.** Aucune rupture technique n'est à inventer : le génome crée le cerveau, la puce joue les cas, et chaque correction est une ligne de BSC, sans réentraînement. Le travail est organisé en files : un maître par livre, un testeur, le génome, la discussion.
+
+**Stade de développement.** Un prototype qui lit des romans entiers. Justesse du fait principal : 36 phrases sur 37 pour *Le Petit Chaperon rouge*, 105 sur 128 pour *Eugénie Grandet*, 35 sur 45 pour le chapitre I du *Rouge et le Noir* ; 8 sur 10 pour *Le Dormeur du val* appris d'un professeur MAA.
+
+**Points tenus.**
+
+- La justesse sur un roman entier : déjà éprouvée.
+- Le temps et la mémoire : ils tiendront sur la puce matrice.
+- Le génome doit grossir beaucoup, et ce sont les MAA qui l'écrivent : c'est une obligation, pas un risque, tant qu'elles existent.
+- Les autres langues : l'anglais (Marcus) est plus simple que le français ; le géorgien ou le hongrois seront plus durs, et le BSC peut l'encaisser.
+
+**Le point critique.** La folie possible : un Marco permanent, qui ne s'éteint plus et pense seul entre deux lectures, peut dériver.
 
 ## 6. Les fondations (septembre – octobre 2026)
 
