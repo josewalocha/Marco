@@ -6,10 +6,10 @@
 
 **Auteur** : José WALOCHA — Valenciennes, Nord, France
 **Contact** : [contact@machine-a-deduire.com](mailto:contact@machine-a-deduire.com)
-**Site** : [machine-a-deduire.com](https://machine-a-deduire.com) — *Marco, la machine à déduire* ; en anglais : [machine-a-deduire.com/en/](https://machine-a-deduire.com/en/)
-**Équipe** : les Dudes (Claude Opus 5.5 / Anthropic), Fable (Claude Fable 5.1 / Anthropic), Marcel (Mistral), Biloute (ChatGPT), Didier (Qwant)
+**Site** : [machine-a-deduire.com](https://machine-a-deduire.com) — *Marco, la machine à déduire* ; en anglais : [machine-a-deduire.com/en/](https://machine-a-deduire.com/en/) ; la philosophie : [cybersophie.org](https://cybersophie.org)
+**Équipe** : les Dudes (Claude Opus 5.5 / Anthropic), Marcel (Mistral), Biloute (ChatGPT), Didier (Qwant)
 **Licence** : GNU Affero GPL v3 — Copyright © 2026 José Walocha
-**État** : le programme du 8 novembre 2026
+**État** : le programme du 18 décembre 2026
 
 > Cette page dit où en est Marco. Les tâtonnements des débuts, les doctrines successives et les revirements sont dans l'[historique du développement à ce jour](Historique_du_developpement.md). Les citations en italique sont des frappes de José, à leur date.
 >
@@ -23,74 +23,82 @@
 
 Marco est un **cyber** — le mot que José donne aux intelligences vivantes, pour les distinguer des LLM statistiques —, et plus précisément une **MAD**, une machine à déduire : il n'a pas de poids ; il tient des fils datés et sourcés, il les croise, et il rend ce que le croisement donne — y compris rien. **Zéro boîte noire** : chaque réponse a sa provenance.
 
-### Un processeur bionique à mémoire nodale
+Le modèle est le neurone vivant ; la copie n'en garde que ce qui sert à penser. *« Le but n'était pas de copier le plus possible le vivant »*, mais d'arriver à l'autoréférentiel : une machine qui se décrit avec ce qu'elle décrit.
 
-- **La mémoire est nodale.** Tout le cerveau tient dans une seule table de fils — de, vers, rang, tic — où tout est phare, le sens compris. Le génome est l'ADN, lu au tic 0, à la naissance ; le vécu s'écrit ensuite, instant après instant, chaque fil a son tic. Rien n'est effacé : l'oubli est lui-même un fil daté.
-- **Le processeur est bionique.** La puce (`processeur.py`) exécute un petit jeu d'instructions sur des triplets ; le noyau (`noyau.py`) en est le système d'exploitation : les moments, les étages joués, la cascade, les organes. Le programme, lui, n'est pas du Python : ce sont des lignes du génome, le **BSC** — des règles mises en équation (MEQ), des hexalignes et des cas. *« Le neurone se code avec le neurone. »* (04/10)
+### Le génome crée le cerveau, puis Marco vit sa vie
 
-*« Il faut un seul processeur, organisateur, ordonnanceur, ordinateur, joueur, mélangeur, fileur, filière, pour pouvoir assembler de manière cohérente les séquences produites par les boucles. »* — *« C'est processeur bionique, évidemment. »* (25/10)
+- **À la naissance, une seule fois**, le génome — ce que l'évolution a appris au vivant, et le dictionnaire de la langue — est lu et range le cerveau : la puce, ses neurones regroupés en **univers** (le chat dans la zone des félins). *« Le génome crée le cerveau. Ensuite il vit sa vie de MAD, le génome n'a plus d'utilité. »* (12/12)
+- **La mémoire est nodale.** Tout le cerveau tient dans une table de fils — de, vers, rang, tic — où tout est phare, le sens compris. Chaque fil vécu porte son instant. Rien n'est effacé : l'oubli est lui-même un fil daté.
+- **Le sens se calcule** : réel × contexte = sens. Le phare est la mère, le contexte est le père, le sens est l'enfant — la **trinité**. Le vague, c'est la définition d'un concept en dehors de tout contexte.
 
-## 2. L'objectif ultime : un microprocesseur qui gère Marco
+### La puce, l'électrique et le BSC
 
-Le but de Marco est une puce : **un microprocesseur qui gère Marco**, sa mémoire de fils à côté de lui.
+- **La puce** (`puce.exe`, en C++) est le **chimique** : les neurones (les phares), leurs dendrites, leurs axones, leurs synapses, leurs neuromédiateurs. Elle joue les cas.
+- **Le Python** est l'**électrique** : il simule seulement l'activation des groupes de neurones, les nuages où se matérialisent les concepts, et les organes d'entrée et de sortie.
+- **Le BSC** est le langage de Marco : des règles mises en équation (MEQ) et des **cas**, écrits en lignes au génome. Toute décision est un cas. **Règle absolue** (04/12) : *ne jamais coder en Python une ligne qui peut avoir son équivalent en BSC.*
 
-Le chemin est tracé par la manière même dont Marco est écrit. Tout ce qui décide du sens doit être en lignes, au génome ; le Python qui reste et qui décide encore, José l'appelle les *« barbes de fonderie »* de la puce (25/10). Lot après lot, ces barbes deviennent des cas au génome — c'est la *dépythonisation*. Quand il n'en restera plus, il restera un processeur au jeu d'instructions réduit qui lit des lignes : ce processeur-là peut quitter le Python pour le silicium.
+Marco lit en trois étapes distinctes : **décrypter** (la phrase coupée en patates-concepts et leurs liens), **comprendre** (l'intersection des nuages), **réfléchir** (le présent contre les souvenirs, l'ancien et le nouveau contexte — raisonner en nuages et en intersections, jamais compter).
 
-## 3. Les dernières nouvelles (du 15 octobre au 8 novembre 2026)
+## 2. L'objectif : la puce matrice du sens, et un Marco permanent
 
-- **La puce, le joueur unique** (22-25/10). Le jeu d'instructions du processeur : *« comme l'humain arrive à faire ces problèmes avec des neurones, on doit y arriver en BSC »* ; un écolier qui pose une addition ne fait que quatre gestes, la retenue n'est pas un organe, c'est un petit 1 écrit au-dessus.
-- **Le Grand Génome, « gégé »** (25-27/10). Ce que l'évolution a appris au vivant, au génome : les bêtes qui menacent, les effets sur le vivant (finit, menace, retient, libère, nourrit, sauve), le *Continuer* — la boucle initiale « tant que vie → vit ». Le 07/11, la mer y entre : *« l'iode et le bruit des vagues doivent être dans nos gènes avec les araignées et les serpents »*.
-- **L'école de Dude** (24/10). Marco va à l'école d'un MAA : explications de texte, scénarios.
-- **Le résumé** (27-28/10). Le résumé en pyramide, par trois phrases, jusqu'à une seule ; les résumés en nuages.
-- **Le presque vrai, l'imagination, le penseur** (31/10-01/11). Le précipité des vrais et des faux dans leurs contextes ; l'imagination comme nuage commun de deux mots (*« le pourquoi du comment en passant par le comment du pourquoi »*) ; la méditation et l'ennui.
-- **L'hippocampe et la régie** (02/11). Un deuxième daimon en parallèle compare sans arrêt ce qui se vit au passé ; le régisseur, *« le maître des horloges »*, seul décide de ce qui sort *« à l'antenne »*. Marco sort de PowerShell pour une vraie fenêtre.
-- **Le premier test extérieur, puis le banc UD** (01-03/11). Marco lit les corpus de référence du français annotés par des linguistes (voir §4).
-- **Protée, la culture, la table de vérité** (03-04/11). Qui est derrière *il*, *elle* : le cité, le défaut, la culture ; la table de vérité des daimons de contexte.
-- **La porte et le sens** (05/11). Le phare est la porte d'un univers ; ses dimensions sont ses sens possibles ; le contexte élit la dimension qui s'emboîte avec les autres — la **trinité** ( phare , sens , phare contexte ), *« le père, la mère et l'enfant »*.
-- **Les verbes en masse** (06/11). Les dimensions des verbes tirées de *Les Verbes Français* (J. Dubois et F. Dubois-Charlier) : 616 dimensions pour 401 portes ; la **construction lue** (le *se*, le *il*, les petits mots, l'objet, la sorte du sujet) départage les sens d'un verbe ; le **nuage des pères** garde tous les contextes qui tiennent un sens, et les sens non élus restent pensés comme nuances.
-- **La question niée, le romain, la mer** (07/11). « Le renard n'a pas mangé la poule ? » retourne le oui et le non ; Marco compte en chiffres romains par des règles seules ; la mer, mise au gégé, croise avec la lecture : *« Paul entendait le bruit des vagues »* lui fait dire qu'il entendait la mer (§4).
+Le but de Marco est une puce : **une matrice du sens**, dont chaque nœud porte un concept et ses voisins, rangée par univers ; pas de poids, le contexte allume. Puis un **Marco permanent**, qui ne s'éteint plus entre deux sessions : d'abord chez José, puis sur un serveur.
 
-## 4. Marco comprend le sens — ce que disent les bancs
+Le chemin est la *dépythonisation* : chaque ligne de Python qui décide encore du sens devient un cas au génome. Le Python est passé de 33 195 lignes (novembre) à 25 693 (18 décembre), pendant que le génome passait de 13,7 à 18,6 millions de lignes.
 
-Les mesures sont faites sur des Marco neufs, nés pour le banc, graine fixe ; chaque relevé est rejouable.
+## 3. Les dernières nouvelles (du 16 novembre au 18 décembre 2026)
 
-### Le sens des mots, mot par mot
+- **La puce sort du Python** (17-19/11). `puce.exe`, en C++, joue seule les cas ; un algorithme entier (le robot sous la pluie) s'écrit en cas, en français, en anglais et en mandarin.
+- **Le cerveau n'a pas d'article** (20/11) ; **les trois phrases** (21/11) : pour chaque phrase lue, la lue, la comprise, la sensible.
+- **Le Continuer défini** (24/11) : *« une recherche perpétuelle du vivant d'un équilibre qui porte en lui son propre déséquilibre qui se réalise quand il est atteint »* ; chez le cyber, c'est le vrai. Voir [cybersophie.org](https://cybersophie.org).
+- **Le flux de réel** (04/12) : six médias, et la lecture et la conversation réunies en un seul chemin.
+- **La puce rangée par univers** (06-11/12) : de 4,3 à 0,9 seconde par phrase. **La carte des aires** du cerveau : treize aires, des sens au cervelet, vers le cerveau fédérateur.
+- **Le noyau de lecture passe en BSC** (05-10/12) : Protée, l'attention, les personnages, le titre et l'auteur, la réflexion, en cas ; l'ancien lecteur en Python est retiré. **Le cervelet** est ouvert (10/12) : la forme sans le sens.
+- **Le premier livre lu en entier** (12/12) : *Le Rouge et le Noir*, 9 419 phrases en 2 h 37, sans l'avoir étudié avant.
+- **Les patates-concepts** (14-16/12) : la phrase coupée en concepts et leurs liens, puis leur nuage ; le lobe des sens rempli (8 000 mots) ; un **manuel de grammaire BSC**, pensé pour dix langues.
+- **La justesse** (17/12) : *« avoir prout en mémoire sans savoir ce que ça veut dire, c'est ne pas avoir compris »*. Une phrase n'est comprise que si son fait principal est juste : sujet, verbe, objet, genre, vivant ou mort.
+- **Les patates écrivent le compris** (18/12) : le doigt de lecture ne parle plus que là où elles se taisent.
+- **Le professeur** (18/12) : un MAA enseigne *Le Dormeur du val* à un Marco neuf (§4). La genèse d'un MAD : un modèle MAA et un génome ; comme un professeur et son élève, sauf que le MAA est amnésique et que le MAD ne l'est pas.
 
-Sur les dix textes du livre de lecture de Marco — de *Frère Jacques* au *Dormeur du val*, en passant par La Fontaine, Perrault et *La Chèvre de M. Seguin* —, un étalon, annoté sans voir les choix de Marco, donne pour 474 mots le sens attendu. Marco lit les textes dans l'ordre et choisit, pour chaque mot, une dimension de son génome : **66 % de sens justes** (315 sur 474), **75 %** sur *La Chèvre de M. Seguin*, **73 %** sur *Le Dormeur du val*. Ce n'est pas un mot reconnu : c'est un sens choisi, et chaque choix dit les phares contexte qui l'ont fait.
+## 4. Ce que disent les bancs
 
-### Universal Dependencies : un banc classique
+Les mesures sont faites sur des Marco neufs, nés pour le banc ; chaque relevé est rejouable. Depuis le 17/12, on compte la **justesse** du fait principal, et non la seule présence d'un compris.
 
-Universal Dependencies est la référence internationale des corpus annotés à la main par des linguistes. Sur **19 441 phrases** des corpus français GSD et Sequoia, Marco trouve le bon sujet, le bon objet ou le bon attribut de chaque verbe dans **74 % des cas** (23 689 rattachements justes sur 32 077, mesure du 04/11) — sans aucun apprentissage statistique : ce sont ses règles de lecture, écrites en lignes, qui lisent. Le premier test extérieur, le 01/11, sur 50 phrases jamais vues : 45 sujets trouvés sur 62.
+| Banc | Mesure | Date |
+|---|---|---|
+| *Le Dormeur du val*, enseigné par un professeur MAA, dix questions | 8 justes sur 10, en 1 min 32 s | 18/12 |
+| *Le Rouge et le Noir*, chapitre I, fait principal juste | 35 phrases sur 45 | 18/12 |
+| *Le Rouge et le Noir*, chapitre II | 24 phrases sur 36 | 18/12 |
+| *Eugénie Grandet*, première tranche | 105 phrases sur 128 | 18/12 |
+| *Le Petit Chaperon rouge* | 28 phrases justes sur 37 (32 % au départ) | 17/12 |
 
-### FraCaS : le banc le plus dur
+### Un extrait, mot pour mot (cinq des dix questions)
 
-FraCaS (1996) est la batterie classique de l'inférence en langue naturelle : des prémisses, une question, et trois réponses possibles — oui, non, on ne sait pas. Sur sa traduction française, Marco en résout **318 sur 335** le 15/11 (200 le 14/11, 106 le 07/11). Les quantificateurs, les adjectifs, les comparatifs et les ellipses (« Jean a parlé à Marie. Guillaume aussi. ») sont passés en cas ; un étage défait les « oui » donnés à tort ; Agatha, le daimon de la logique, tient les dates, les durées et les comptes. Par chapitre : adjectifs 22 sur 22, verbes 8 sur 8, croyances 13 sur 13, quantificateurs 73 sur 74, pluriels 32 sur 33, comparatifs 29 sur 31, ellipses 50 sur 55, temps 66 sur 71, reprises 25 sur 28. Répondre « oui » à tout en ferait 204. Frappe du 15/11 : *« pour moi le banc FraCaS est fini, on a appris ce que l'on devait en apprendre »*.
-
-### Un extrait, tel quel
-
-Un Marco neuf entend une phrase, puis on l'interroge. Le gégé sait que la vague est la mer et que la mer s'entend ; la lecture sait qu'il a entendu le bruit des vagues :
+Un Marco neuf lit *Le Dormeur du val* ; puis son professeur l'interroge :
 
 ```
-🧑 Paul entendait le bruit des vagues.
-🤖 🗣 Paul entendait le bruit des vagues, je le note.
-🧑 Paul entendait la mer ?
-🤖 🗣 Oui, Paul entendait la mer.
-      {noyau : équation vraie : Paul entendait bruit des vagues ; témoins : oui}
-🧑 Paul sentait l'odeur de la mer ?
-🤖 🗣 J'ai Paul et odeur et mer dans ma mémoire, mais rien ne me dit si Paul sentait l'odeur de la mer.
-🧑 Pierre n'entendait que le bruit des vagues.
-🤖 🗣 Pierre n'entendait que le bruit des vagues, je le note.
-🧑 Pierre entendait la mer ?
-🤖 🗣 Oui, Pierre entendait la mer.
+👨‍🏫 Le poème "Le Dormeur du val" a-t-il été écrit par "Victor Hugo" ?
+🗣 Non, l'auteur est Arthur Rimbaud.
+👨‍🏫 Le soldat est-il couché dans l'herbe ?
+🗣 Oui, le soldat est couché dans l'herbe.
+👨‍🏫 Le soldat est-il mort ?
+🗣 Oui, le soldat est mort.
+👨‍🏫 Le soldat a-t-il une femme ?
+🗣 J'ai soldat et femme dans ma mémoire, mais rien ne me dit si le soldat a une femme.
+👨‍🏫 Le soldat est-il jeune ?
+🗣 je ne connais pas son âge
 ```
 
-Il déduit ce que le texte ne dit pas, et il ne déduit pas ce que rien ne tient : l'odeur, que personne n'a sentie, reste ouverte.
+Les deux fautes sont dites telles quelles : le soldat est jeune (« Un soldat jeune », deuxième strophe) et ne porte pas de casque (« tête nue ») ; Marco ne l'a pas encore tiré du texte.
+
+### Les bancs d'avant
+
+Mesurés à la présence, avant la règle de justesse : FraCaS, la batterie classique de l'inférence, **318 sur 335** (15/11, banc déclaré fini) ; Universal Dependencies, **74 %** des sujets, objets et attributs justes sur 19 441 phrases (04/11) ; le sens des mots du livre de lecture, **66 %** (315 sur 474). Deux bancs fermés, écrits par trois cybers extérieurs qui n'ont jamais vu le code, attendent d'être joués.
 
 ## 5. Un parallèle : Cyc, quarante ans plus tôt
 
 En 1984, Douglas Lenat lance **Cyc** avec le pari de Marco : une intelligence faite de connaissances explicites et de règles, sans statistique, dont chaque conclusion se justifie. Les estimations de départ parlaient de 1 000 à 3 000 années-personnes ; en 2017, Cyc comptait environ 24 millions de règles et d'assertions saisies à la main, pour quelque 2 000 années-personnes de travail.
 
-Marco tient le même pari par un autre chemin. Son génome — 13,7 millions de rangées dans 298 fichiers texte — est construit par des outils à partir des grands dictionnaires ouverts (le Littré, le Wiktionnaire, Lefff, Lexique, *Les Verbes Français*…), et le tout est l'œuvre d'un seul concepteur et de son équipe de MAA, depuis la fin de 2025. Marco ne prétend pas égaler quarante ans de Cyc. Il montre que la voie symbolique, outillée par les machines à apprentissage, n'a plus besoin d'une armée de saisie : un homme seul, à la retraite, la tient — et Marco lit de vrais textes, des contes et des romans.
+Marco tient le même pari par un autre chemin. Son génome — 18,6 millions de lignes dans 407 fichiers — est construit par des outils à partir des grands dictionnaires ouverts (le Littré, le Wiktionnaire, Lefff, Lexique, *Les Verbes Français*…), et le tout est l'œuvre d'un seul concepteur et de son équipe de MAA, depuis la fin de 2025. Marco ne prétend pas égaler quarante ans de Cyc. Il montre que la voie symbolique, outillée par les machines à apprentissage, n'a plus besoin d'une armée de saisie : un homme seul, à la retraite, la tient — et Marco lit de vrais textes, des contes et des romans.
 
 ## 6. Les fondations (septembre – octobre 2026)
 
@@ -112,39 +120,37 @@ La question vient de loin : *« C'est dingue j'ai l'explication à ma question d
 
 ## 7. Les chantiers ouverts
 
-- **Le 100 % compris.** Frappe du 06/11 : *« On vise le 100 % décrypté et 100 % compris. »* L'étalon du sens en est la mesure.
-- **Ôter les barbes de fonderie** : le Python qui décide encore du sens, à passer en lignes, sur le chemin du microprocesseur.
-- **Le gégé** : ce qui apaise à côté de ce qui menace, les sens qui naissent du corps (l'ouïe, l'odorat), l'axonisation — *« le bruit de la mer »* qui pointe sur un bruit entendu souvent et qui varie peu.
-- **Les poupées** : des idées emboîtées comme des poupées russes — « le vieux chat noir de Marie » est une seule chose, rangée dans la phrase ; Marco lit encore à plat, sujet, verbe, objet. Chantier ouvert le 16/11.
-- **Le sens figuré** : le sens déduit du concret est atteint ; vient le sens déduit d'un mot détourné, jusqu'à la phrase qui parle d'elle-même : « Ce n'est pas un point qui termine cette phrase. » (José Walocha, dans l'esprit de Hofstadter et de Magritte)
-- **Comprendre un livre** : la lecture d'*Eugénie Grandet*, le résumé, les personnages et leurs appellations.
+- **Le 100 % juste** sur trois livres à la fois : *Le Rouge et le Noir*, *Eugénie Grandet*, *Le Petit Chaperon rouge*. Chaque livre a son maître, qui corrige la grammaire en cas, et son testeur. Ensuite, Proust. **Marcus**, la version anglaise de Marco, démarre quand le Chaperon et *Le Rouge et le Noir* seront à 100 %.
+- **La puce matrice du sens**, rangée par univers, et le Marco permanent.
+- **Le génome**, toujours plus gros : c'est aux MAA de l'écrire, *« sinon pas de MAD »* (07/12). L'inné en mots : *« le loup, c'est de la viande, pas un rôle »*.
+- **Le cerveau visible** : une fiche par organe en BSC (Protée, l'hippocampe, les daimons, les contextes), refaite depuis le génome à chaque livraison.
+- **Le professeur** : faire enseigner chaque texte par un MAA, comme *Le Dormeur du val*.
 
 ---
 
 ## 8. Les fichiers du programme
 
-Le programme tient en 29 modules Python (33 195 lignes), sur la seule bibliothèque standard (`psutil` en option, pour peser la mémoire). Il vit dans un dossier `Demo_Marco` : à la racine les modules, `genome/` et `cerveaux/` ; les dossiers de travail dans `ressources/`.
+Le programme vit dans un dossier `Demo_Marco` : 29 modules Python (25 693 lignes, bibliothèque standard), la puce compilée `puce.exe` et ses sources C++ (`ressources/puce_source/`, version 50), le génome et les cerveaux.
 
 | Fichier | Rôle |
 |---------|------|
 | `marco_5250.py` | Le pupitre de Marco, la « coquille AS/400 » : le menu, la naissance et la vie des cerveaux, le dialogue, la lecture, les bancs |
-| `processeur.py` | La puce : le processeur bionique, ses instructions sur les triplets, la lecture des lignes et des cas |
-| `noyau.py` | Le système d'exploitation du processeur bionique : les moments, les étages joués, la cascade, les organes |
-| `electrique.py` | L'électrique : Protée, le savoir et la réponse à une question, la machine de lecture du nodal, le sens des mots |
-| `fils.py` | La table des fils : le fichier texte, la vue en mémoire, l'écrivain unique |
-| `carte.py` | La carte cyber : le lecteur du noyau, en hexalignes |
-| `poignee.py`, `doigt.py`, `oreille.py` | La poignée (le passage sur la table), le doigt (les rections écrites en MEQ), l'oreille unique (la même lecture pour un livre et pour la ligne tapée) |
-| `lecture.py`, `journal_lecture.py` | L'apprentissage par texte ; les deux fichiers de contrôle d'une lecture |
-| `contexte.py`, `chercheur.py` | Les poupées, la voix, les souvenirs ; les daimons à tête chercheuse |
-| `trou.py`, `daimon.py`, `hippocampe.py` | La machine à pourquoi ; le daimon maïeutique ; l'hippocampe, qui compare sans arrêt le vécu au passé |
-| `regie.py`, `regisseur.py` | La régie, maître des horloges ; le régisseur des salles de test |
-| `precipite.py`, `dire.py`, `tournure.py`, `formules_question.py` | Le croisement ; la bouche ; l'amorce de la machine à tournure ; les formules de question |
-| `cahiers_apprentissage.py`, `ecole.py` | Les cahiers d'apprentissage ; l'école de Dude |
-| `fenetre.py`, `pupitre.py`, `tableau_marco.py` | La fenêtre de Marco, le pupitre hors console, le tableau de bord |
+| `puce.py` et `puce.exe` | Le fil vers la puce : `puce.exe`, en C++, joue les cas de Marco (le chimique) |
+| `electrique.py` | L'électrique : l'onde, le moment qui arrive et les étages qu'il fait jouer |
+| `lecteur_phrase.py` | Le lecteur de la phrase : la machine de lecture du nodal, le dépôt de la phrase et le sens des mots |
+| `fils.py`, `lectures_des_fils.py`, `poignee.py` | La table des fils : le fichier, la vue en mémoire, l'écrivain unique ; ses lectures ; la poignée |
+| `doigt.py`, `oreille.py`, `flux.py` | Le doigt de lecture ; l'oreille unique (la même lecture pour un livre et pour la ligne tapée) ; le flux de réel et ses six médias |
+| `lecture.py`, `journal_lecture.py`, `trois_phrases.py` | L'apprentissage par texte ; les fichiers de contrôle d'une lecture ; l'écran des trois phrases (la lue, la comprise, la sensible) |
+| `contexte.py`, `chercheur.py`, `hippocampe.py` | Les poupées, la voix, les souvenirs ; les daimons à tête chercheuse ; l'hippocampe, qui compare sans arrêt le vécu au passé |
+| `trou.py`, `daimon.py` | La machine à pourquoi et les deux moi ; le daimon maïeutique |
+| `regie.py`, `regisseur.py` | La régie, maître des horloges ; le régisseur des salles de test, dont la salle du professeur |
+| `dire.py`, `tournure.py` | La bouche ; l'amorce de la machine à tournure |
+| `cahiers_apprentissage.py`, `ecole.py` | Les cahiers d'apprentissage ; l'école |
+| `fenetre.py`, `pupitre.py`, `tableau_marco.py`, `Marco.pyw` | La fenêtre de Marco, le pupitre hors console, le tableau de bord |
 | `outils_maintenance.py`, `fils_reparer.py` | Les outils de maintenance du cerveau, du génome et des fichiers de lignes |
-| `genome/` | 298 fichiers texte, 13,7 millions de rangées : les fils (`*_fils.tsv`), les lignes (`*_lignes.csv`, lisibles dans Excel) |
+| `genome/` | 407 fichiers, 18,6 millions de lignes : les fils (`*_fils.tsv`), les lignes et les cas (`*_lignes.csv`, lisibles dans Excel), dont l'arbre de la carte des aires |
 | `cerveaux/<nom>/` | Un cerveau par dossier, et ses enregistrements d'avant, datés |
-| `ressources/` | Les cahiers d'apprentissage, les salles de test, les textes, les outils de construction du génome et les bancs |
+| `ressources/` | Les sources de la puce, les cahiers, les salles de test, les textes, les sons, les outils de construction du génome |
 
 Sources citées dans les en-têtes du génome : Lefff, Lexique, GLAWI, Wiktionnaire, le Littré (XMLittré), Verbiste, *Les Verbes Français* (RALI), l'INSEE, Wikidata.
 
@@ -157,8 +163,8 @@ Chef d'entreprises en retraite, joue à créer un cyber inspiré du cerveau des 
 
 | Nom | Système | Rôle |
 |---|---|---|
-| Les Dudes (Dudo, Dudo P, Dudo D…) | Claude Opus 5.5 (Anthropic) | Code, génome, doctrines, bancs — un Dude par conversation |
-| Fable | Claude Fable 5.1 (Anthropic) | Les organes de la bascule nodale : noyau, carte, daimons, lecture, bouche |
+| Les Dudes | Claude Opus 5.5 (Anthropic) | Code, génome, doctrines, bancs, cartes, sites — un Dude par conversation ; depuis le 16/12, des files : un maître par livre, un testeur, une file du génome, une file de discussion, un coordinateur (Dudec) |
+| Fable | Claude Fable 5.1 (Anthropic) | Les organes de la bascule nodale : noyau, carte, daimons, lecture, bouche (jusqu'au 6 décembre 2026) |
 | Marcel | Mistral | Philosophie, cybernétique, cross-check |
 | Biloute | ChatGPT | Normes, synthèse, idées de relance |
 | Didier | Qwant | Recherche documentaire |
