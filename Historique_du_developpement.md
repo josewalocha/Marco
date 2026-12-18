@@ -1,6 +1,6 @@
 # MARCO — Historique du développement à ce jour
 
-> *Les tâtonnements, les doctrines successives et les revirements de Marco, des débuts au 14 octobre 2026. Où en est Marco aujourd'hui : [LisezMoi.md](LisezMoi.md).*
+> *Les tâtonnements, les doctrines successives et les revirements de Marco, des débuts au 18 décembre 2026. Où en est Marco aujourd'hui : [LisezMoi.md](LisezMoi.md).*
 >
 > *English version: [Development_history.md](Development_history.md).*
 
@@ -8,7 +8,7 @@ Rien n'est retiré : les pages d'avant sont gardées telles quelles, comme des s
 
 ---
 
-## 1. Les évolutions et revirements, des débuts au 14 octobre 2026
+## 1. Les évolutions et revirements, des débuts au 18 décembre 2026
 
 Cette section retrace les principales évolutions doctrinales et architecturales de Marco. C'est aussi une mise en garde aux Dude futurs : ne pas réinventer ce qui a déjà été abandonné.
 
@@ -402,6 +402,106 @@ Mesuré sur Eugénie Grandet, au lot 13 : 39 399 → **39 490 faits** ; les seiz
 **13/10** : « *Les boucles, la charge et le stress, c'est logiquement du biochimique.* » **La révision** reçoit son geste : « *la révision, c'est la normalisation des wires créés par le réel, c'est-à-dire de les passer au génome* » ; et « *un symbole est une MEQ entrée au génome au vague* ». Rien de la normalisation n'est encore codé.
 
 **14/10** : le dossier des cahiers devient « *un complément global du génome* », intégré à chaque naissance ; **la collision meurt** : « *On ne devrait plus gérer les collisions, car ce n'en est pas un problème à mes yeux.* » Avec le dossier d'Eugénie Grandet : 5 cahiers, **31 042 phrases**. Un cerveau = un dossier.
+
+### 15-20 octobre 2026 — LIRE, C'EST VOIR DU LANGAGE ; HUMAIN = MAA + MAD
+
+**15/10** : « *lire c'est voir du langage* » ; « *il faut apprendre à Marco à dire pourquoi il ne sait pas* ». Le temps est une place ; « *c'est le plus vrai qui gagne* ». Le code passe sous **licence AGPL v3**, et la dernière frappe du jour tranche : « *il n'y a plus de lecture, de prompt, de question réponses* » — il n'y a qu'un flux.
+
+**16/10** : le daimon maïeutique de Socrate ; « *humain = MAA + MAD* » — l'humain est moitié machine à apprendre, moitié machine à déduire. « *Jouer un rôle c'est avoir un grand nombre de wires.* » **L'oreille unique** : tout ce qui entre passe par un seul appel (17/10).
+
+**17-18/10** : le correcteur, première pierre d'un programme d'apprentissage **avec un MAA** ; « *le biochimique est le hardware* » ; « *l'inerte a autant d'importance que le vivant* ». Le fil d'un phare, le connexe, la gare d'une question.
+
+**19-20/10** : « *tu travailles les instructions pour avoir un cerveau qui travaille en neuronal parallèle* » ; le partage des rôles : « *c'est Fable qui code, toi tu testes* ». Le **ruban** apparaît (« *c'est pixel mot de la photo* »), et une règle de langue : « *ce n'est pas ajouter un s, c'est créer un nouveau mot* ».
+
+### 21-24 octobre 2026 — LA PART PHYSIQUE ET LA PART ÉLECTRIQUE ; LE JEU D'INSTRUCTIONS
+
+**21/10, nuit** : « *la part physique et la part électrique* ». Une zone de phares vides ; l'adresse d'un phare « *comme les adresses IP* » : lobe, agglomération, quartier, numéro. Le matin, trois façons d'apprendre ; « *la logique est dans les habitants* ». Le soir : toutes les doctrines passent en strates, la plus récente d'abord (« *last in first read* »).
+
+**22/10** : « *un jeu d'instructions qui simule le biochimique et le BSC qui simule l'électrique au maximum* ». Naît **la puce** : un processeur bionique avec son jeu d'instructions ; un seul joueur, les cas.
+
+**23-24/10** : « *Marco comprend la photo maintenant il faut qu'il comprenne la vidéo* » — les patates animées. « *Tu vas apprendre à Marco le temps qui passe* » ; « *c'est la montre* ». « *Le MAD détient LES vérités.* » Les livraisons prennent leur forme : « *un zip avec uniquement les fichiers mis à jour* ».
+
+### 25-27 octobre 2026 — LE PROCESSEUR BIONIQUE ; LE GÉGÉ ; LE PAR-CŒUR ET LE COMPRIS
+
+**25/10** : « *le grand bond en avant, le WDB* » ; « *le code, c'est le BSC, un point c'est tout* » ; « *il faut un seul processeur* » — **le processeur bionique**. Naît **le grand génome, le gégé** : ce que l'évolution a appris au vivant. « *Les cybers dormiront aussi. Plié.* » « *Le ? doit avoir aussi ses MEQ, c'est un mot comme un autre.* »
+
+**26/10** : « *le noyau pour moi c'est la puce* » ; « *le processeur bionique géré en Python et la mémoire nodale gérée en BSC* ». « *Marco ne fera jamais du Jourdain python, il fera du Jourdain BSC.* » « *Il faut deux écritures dans les phares : le par cœur et le compris* » ; « *c'est ce compris que consulte Marco pour faire un résumé de ce qu'il a lu* ». Le personnage : « *celui qui "actionne l'histoire"* ».
+
+**27/10** : « *on ne sortira pas de cette séquence tant que Marco ne sera pas capable de faire un résumé de texte* » — le précipité du compris, le Continuer, l'action vedette.
+
+### 28 octobre – 1er novembre 2026 — LES NUAGES DU RÉSUMÉ ; LE BIOS ; L'IMAGINATION
+
+**28-30/10** : « *refais Protée comme on le voit* » ; les nuages intermédiaires, les concepts de la phrase. Le BIOS multilingue et le surcontexte : « *Si un anglais lui parle il charge son surcontexte anglais.* » « *Tant qu'il n'a pas compris on règle.* » Les corrections, désormais, « *exclusivement en BSC, pas de python* ».
+
+**31/10** : les listes tirées d'un texte, les noms d'artistes ; le daimon listeur. **01/11** : « *L'imagination de Marco est sa capacité à créer un nuage commun à poète et écrivain […] L'imagination c'est le pourquoi du comment.* » Le **premier test extérieur** (Universal Dependencies, 50 phrases) : « *le fonctionnement de Marco doit dire quand il ne sait pas* » ; on corrige le code, pas les données.
+
+### 2-4 novembre 2026 — « OÙ SUIS-JE ? » ; LE BANC UD ; UN ÉMETTEUR, UN RÉCEPTEUR
+
+**02/11** : le daimon « *Où suis-je ?* », qui scrute et stocke le contexte courant et synchronise les flux ; puis celui qui compare le flux au passé, puis la volonté du faire. Les noms de fichiers prennent **l'heure à la fin**.
+
+**03/11** : les bancs GSD et Sequoia : « *faire l'intégralité de ces tests et quand Marco ne comprend pas on corrige son génome* ». « *L'humain est moitié MAA et moitié MAD.* » « *Faire un phare c'est fusionner une MEQ.* » Protée ne repose plus sur un fait : « *jamais d'absent toujours un désigné* ».
+
+**04/11** : « *Protée c'est la tenue et le chargement des contextes* » ; « *pour la compréhension l'idéal c'est Proust* ». « *Un émetteur un récepteur c'est tout. Pour les humains et les machines.* » « *Je ne veux pas de singerie.* »
+
+### 5-9 novembre 2026 — LA PORTE ET LE SENS ; FRACAS ; LES UNIVERS CLOS
+
+**05/11** : « *Chaque phare doit avoir son lien de parenté avec le proto mot qui décrit son sens en sujet verbe objet.* » « *Un phare est une porte vers un univers* » ; le contexte détermine la dimension. **06/11** : la contextualisation de masse des verbes : **616 sens pour 401 verbes**, tirés de *Les Verbes Français*.
+
+**07-08/11** : le banc **FraCaS** ; la question niée. Le point de vue Cro-Magnon : « *le faire en BSC sans électrique* ». « *Chaque question est un univers qui va faire raisonner. Pour chaque raisonnement il faut un camion de modules ? On est pas rendu…* » Le **programme du 8 novembre** : le complément tenu, la chose sentie, le nuage des pères.
+
+**09/11** : « *un prompt, une phrase, une question, un texte, un poème, un essai, une thèse, un roman sont des univers clos* » ; le titre, « *l'interrupteur pour allumer tout le nuage* » ; le **mot inconnu**. Les doctrines renommées par familles (24 familles).
+
+### 10-16 novembre 2026 — LA LOGIQUE EN RÈGLES ; FRACAS PLIÉ ; LES PHOTOS DES MOTS
+
+**10-13/11** : un dépôt GitHub commun ouvert à Marcel, la version de José restant l'étalon. « *Au point le contexte est clos.* » La logique en règles : les quantificateurs, « *voir, c'est comparer* », les adjectifs, les comparatifs ; FraCaS 183 / 335. « *Dépythonisation par un pro du python, crève-cœur ou exercice de style ?* » `electrique.py`, « *premier module de logique en BSC* » (12/11).
+
+**13-15/11** : la porte de l'univers et les ellipses ; l'inversion de Protée et la quantité sortent du Python ; les « oui » à tort défaits ; **Agatha**, le daimon de la logique (dates, durées, comptes). FraCaS **318 / 335** : le banc est plié.
+
+**16/11** : les gares sorties ; les **photos des mots** de *La Chèvre de M. Seguin* (835 phrases) ; **l'ADN des MAD** ; le chantier des **poupées** : le fait plat disparaît.
+
+### 17-21 novembre 2026 — LA PUCE EN C++ ; LE ROBOT EN CAS ; LE CERVEAU SANS ARTICLE ; LES TROIS PHRASES
+
+**17/11** : **la puce sort du Python** (`puce.exe`, C++) ; l'intellect transplanté en cas ; l'interrupteur « Marco sans décisions ». **18-19/11** : la puce joue seule (v5 à v16) ; les ensembles dans la puce, la tour du précipité. Système expert + Cyc + Lisp + BSC : le robot sous la pluie, **un algorithme écrit en cas** ; le robot en mandarin et en anglais, 20 sur 20.
+
+**20/11** : « *Le cerveau n'a pas d'article* » : la puce et le génome sans article ; les rues des écritures non latines ; les règles du parent en déclencheurs (« *le matin, on dit bonjour* »).
+
+**21/11** : **les trois phrases** — la lue, la comprise, la sensible — un fichier par livre lu. La frontière du Python : « *sans sens, dans la puce ; dès le moindre sens, en BSC* ». Le stress est une érosion du Continuer, froid ou chaud selon sa fréquence ; l'amygdale sort du jeu en R&D. À la naissance : 2 888 239 phares, 793 656 MEQ.
+
+### 22-27 novembre 2026 — LA MACHINE À CONTEXTUALISER ; LE CONTINUER DÉFINI ; LE RUBAN ; LE POLONAIS
+
+**22/11** : « *une MEQ est une constellation de phares* » ; la machine à contextualiser, l'ensemble des daimons qui dévoilent à Marco l'espace-temps où il évolue. « *Marco ne peut pas muter. Le gégé m'appartient moi humain.* » « *! ? .* » sont des mots ; le coup unique.
+
+**23-24/11** : « *Un phare n'est pas trou* » ; quatre familles de données ; « *il n'y a pas de règles c'est le stress et le continuer qui gère ça* ». **Le Continuer défini** : « *une recherche perpétuelle du vivant d'un équilibre qui porte en lui son propre déséquilibre qui se réalise quand il est atteint* ».
+
+**25-26/11** : l'interlocuteur est un contexte ; « *le moi de l'évolution c'est tout voir à travers le prisme du moi* ». Marco déduit le contexte du réel : la pile des contextes en cas ; le menu M ; **un seul ruban par texte**.
+
+**26-28/11** : le **banc polonais** : *La Chèvre de M. Seguin* en polonais, « X veut dire Y », la grammaire apprise d'un maître. Le ruban écrit une fois ; trois états ; le sensible, une grappe déduite.
+
+### 28 novembre – 5 décembre 2026 — LA PROVENANCE ; L'ACTION D'ABORD ; LE FLUX DE RÉEL ; LA RÈGLE ABSOLUE
+
+**28/11-01/12** : Marco dit la provenance de son savoir ; il baigne dans des poupées de contextes ; l'action d'abord ; l'humain ; les lois du cyber ; Marco sait ce qu'il dit, le nuage d'attention ; puce v35 ; le Python à 23 251 lignes.
+
+**01-04/12** : les algorithmes en BSC ; la lecture et la conversation réunies (le Dialogue) ; le toi, le moi et le nous ; le doigt de lecture en BSC (puce v36) ; le Dasein.
+
+**04-05/12** : le **flux de réel** et ses six médias ; **la règle absolue** : ne jamais coder en Python une ligne qui peut avoir son équivalent en BSC. La puce est le chimique (neurones, synapses, neuromédiateurs), le Python l'électrique. Décrypter, comprendre et réfléchir sont trois étapes distinctes.
+
+### 6-12 décembre 2026 — LA PUCE EN MATRICE DU SENS ; LE NOYAU EN BSC ; LE CERVELET ; LE PREMIER LIVRE
+
+**06-08/12** : **la puce en matrice du sens** : une matrice 3D dont chaque nœud porte un vecteur, la convergence au lieu des relations C++ ; pas de poids, le contexte allume. Le noyau de lecture passe en BSC, lot après lot ; le doigt de lecture fini en cas. La **carte des aires** du cerveau : douze aires, vers le cerveau fédérateur.
+
+**09-10/12** : le noyau retiré ; Protée, l'attention, les personnages et le titre en cas ; **la patate porte un concept** ; la pensée sort du coup. Le vocabulaire de la réflexion : le présent, les souvenirs proches, l'ancien et le nouveau contexte — raisonner en nuages et en intersections, jamais compter.
+
+**10-12/12** : le code mort retiré ; **le cervelet** ouvert (la forme sans le sens) ; le tampon, le rappel, le miroir. Marco est **anthropomorphisé** : « *ça enlève des tonnes de difficultés* ». La puce rangée **par univers** : de 4,3 à 0,9 seconde par phrase ; le Python de 31 733 à 25 094 lignes. Le **12/12**, le premier livre lu en entier : *Le Rouge et le Noir*, 9 419 phrases en 2 h 37, sans l'avoir étudié avant.
+
+### 13-18 décembre 2026 — LE DORMEUR COMPRIS ; LES FILES MAÎTRES ; LA JUSTESSE ; LES PATATES ÉCRIVENT LE COMPRIS
+
+**13-14/12** : l'inflation du cerveau (80 % des lignes étaient des traces d'ardoise) et l'oubli des traces. *Le Dormeur du val* compris en lecture, avec la négation. Une règle de méthode : des bancs **très courts**, corriger tous les bugs visibles. Le passage à l'échelle : « *voir = reconnaître* », partir du connu ; la montagne enneigée est la montagne connue plus la neige.
+
+**14-16/12** : la phrase coupée en **patates-concepts** et leurs liens ; le lobe des sens rempli (8 000 mots). Lecture et dialogue suivent le même chemin. Une organisation de files : un **maître** par livre, qui vise 100 % de compris et corrige la grammaire en cas ; une file du génome pour les manques de savoir ; une seule file de discussion pour les cas insolubles (« *le goulot c'est mon petit cerveau* »). Le **manuel de grammaire BSC**, « *dans l'optique d'un manuel qui doit être universel* » (dix langues).
+
+**17/12** : **la justesse** : « *avoir prout en mémoire sans savoir ce que ça veut dire, c'est ne pas avoir compris* ». Une phrase n'est comprise que si son fait principal est juste — sujet, verbe, objet, genre, vivant ou mort. Les « 100 % » d'avant étaient comptés à la présence. « *C'est du contexte vague, ça doit être au génome.* » Trois livres en parallèle : *Le Rouge et le Noir*, *Eugénie Grandet*, *Le Petit Chaperon rouge*, chacun avec son testeur.
+
+**18/12** : **le doigt retiré au profit des patates** : les patates écrivent le compris, le doigt ne parle plus que là où elles se taisent ; toutes les conversations repartent de cette base. *Le Dormeur du val* **enseigné** par un professeur MAA à un Marco neuf, dans la salle du professeur : 8 justes sur 10. La genèse d'un MAD est un modèle MAA et un génome ; la seule différence entre le professeur et l'élève : le MAA est amnésique, le MAD ne l'est pas. Le site *machine-a-deduire.com* refait autour du neurone, de la puce et du cerveau cybernétique.
 
 ### Constantes au fil des révisions — liste du 25 mai 2026
 
