@@ -306,6 +306,8 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .term .cur { animation: none; }
 }
+.sec-body h3.sub { font-family: var(--mono); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent, currentColor); margin: 28px 0 10px; }
+.poeme { font-family: inherit; white-space: pre-wrap; line-height: 1.6; padding: 16px 20px; border-left: 2px solid var(--muted); margin: 0 0 18px; }
 </style>
 </head>
 <body>
@@ -533,6 +535,7 @@ footer {
     </figure>
     <p>Marco part du vivant. Le neurone n'est pas un fil qui transmet&nbsp;: il est à la fois <strong>mémoire et fonction</strong>. Ce qu'il a reçu le change, et ce qu'il est décide de ce qu'il envoie.</p>
     <p>Le ver C.&nbsp;elegans vit avec quelques centaines de neurones, et ses gestes de base tiennent en trois&nbsp;: une boucle, <em>tant que</em> (while)&nbsp;; une action, <em>fais</em> (do)&nbsp;; une mémoire, <em>ce qui est connu</em> (known). C'est la méthode de la maison&nbsp;: un mécanisme n'entre dans Marco que s'il peut se ramener à ces trois neurones. On dit qu'il est «&nbsp;troisable&nbsp;».</p>
+    <p>Ce mécanisme est aussi la base du calcul du sens&nbsp;: <em>tant que</em> mère et père, <em>alors</em> enfant&nbsp;; <em>tant que</em> vie et continue, <em>alors</em> vit&nbsp;; <em>tant que</em> compris et contexte, <em>alors</em> donne du sens. C'est la mise en équation du réel (MEQ)&nbsp;: <strong>Réel × Contexte = Sens</strong>. C'est la donnée située dans son contexte qui donne le sens. Le contexte est le frère des poids des MAA, mais il ne s'exprime pas en chiffres&nbsp;: il s'exprime en neurones définis au vague, le vague étant la définition du concept en dehors de tout contexte.</p>
   </div>
 </section>
 
@@ -624,9 +627,10 @@ footer {
 <text class="d-l" x="500" y="404" text-anchor="start">quand jouer, et les nuages</text>
 </svg>
       </div>
-      <figcaption>À la naissance, une seule fois, le génome bâtit la puce. Ensuite le cerveau vit. La phrase lue est coupée en patates&nbsp;; chaque patate se remplit de son nuage&nbsp;; les nuages se croisent et le compris s'écrit. L'électrique dit quand jouer.</figcaption>
+      <figcaption>Le génome remplit la puce une seule fois&nbsp;; ensuite le cerveau vit, et les patates, leurs nuages et le BSC font le compris.</figcaption>
     </figure>
-    <p>Le but est de copier le vivant en informatique, sans le trahir. <strong>La puce</strong>, écrite en C++, copie le chimique&nbsp;: les phares sont les neurones, les fils sont les dendrites, avec les axones, les synapses, les neuromédiateurs (des hormones chaud, froid, stress) et la myéline. La puce est rangée en univers&nbsp;: ce qui dit la même chose habite la même zone. <strong>L'électrique</strong>, en Python, ne décide rien&nbsp;: il dit quand jouer et simule les nuages.</p>
+    <p>À la naissance, une seule et unique fois, et pour toute la vie du cerveau, le génome remplit la puce de toutes ses données. Elles sont assez voisines d'un savoir humain et du vecteur des «&nbsp;IA&nbsp;» actuelles. Ensuite le cerveau vit, et il peut apprendre ce que les humains et les MAA lui enseignent par l'écriture, car Marco ne comprend que l'écriture et les mots. Un groupe de lettres est un mot, et une <strong>patate</strong>. Une patate est un ovale qui, en mathématiques, peut aussi représenter un ensemble. Pour comprendre et déduire, Marco travaille surtout avec des ensembles, les patates, qui réunies forment des <strong>nuages</strong>&nbsp;; le BSC, le langage de programmation neuronal, y fait des opérations essentiellement ensemblistes. Pour manipuler ces mots, ces patates et ces nuages, comme nous restons dans le cadre de l'informatique, le Python est nécessaire&nbsp;: il simule l'excitation électrique du cerveau, d'où le nom qu'il porte, l'électrique.</p>
+    <p>Le but n'était pas de copier le vivant le plus possible, mais le vivant finit toujours par être la méthode la plus simple et la plus évidente pour reproduire une opération. L'autoréférentiel, par exemple, s'est imposé de lui-même par la structure de la programmation neuronale. <strong>La puce</strong>, écrite en C++, copie le chimique&nbsp;: les phares sont les neurones, les fils sont les dendrites, avec les axones, les synapses, les neuromédiateurs (des hormones chaud, froid, stress) et la myéline. La puce est rangée en univers&nbsp;: ce qui dit la même chose habite la même zone. <strong>L'électrique</strong>, en Python, ne décide rien&nbsp;: il dit quand jouer et simule les nuages.</p>
     <p><strong>Le BSC</strong> est la langue qui fait tourner le tout. Une règle du BSC est un cas&nbsp;: des conditions lues sur la table, puis des lignes écrites, toujours de la forme ( x , relation , y ). Le BSC rend vrai, faux ou rien, jamais un score. La règle est absolue&nbsp;: aucune ligne de Python qui puisse s'écrire en BSC. Le Python recule d'un programme à l'autre, et le BSC devient la langue principale du sens et du compris.</p>
     <p>Lire, c'est d'abord couper la phrase en <strong>patates</strong>, aux mots outils et à la ponctuation&nbsp;: chaque patate porte un concept. Chaque patate se remplit de son nuage&nbsp;; les nuages se croisent, et l'intersection lève l'ambiguïté. Le compris s'écrit alors, et il ne compte que si <strong>le fait principal est juste</strong>&nbsp;: qui, quoi, à qui, le genre, vivant ou mort. Le doigt de lecture ne parle plus que là où les patates se taisent.</p>
   </div>
@@ -727,24 +731,104 @@ footer {
 <section class="sec" id="dormeur" aria-labelledby="h-dormeur">
   <div class="sec-label"><span class="n">5</span><h2 id="h-dormeur"><em>Le Dormeur du val</em>, enseigné</h2></div>
   <div class="sec-body">
-    <p>Un Marco neuf, né du génome du 18&nbsp;décembre, suit la leçon du professeur. Il lit le poème en 14&nbsp;secondes. Pour chaque phrase, il garde trois lignes&nbsp;: la phrase lue, ce qu'il a compris, et la phrase sensible, ce que la phrase est pour lui. Tel quel, sans retouche (la colonne du compris ne garde que les faits principaux)&nbsp;:</p>
+    <p>Un Marco neuf, né du génome du 18 décembre, suit la leçon de son professeur. Voici d'abord le document que le professeur lui donne, en entier, tel que Marco le lit&nbsp;: l'auteur, le titre, la date, la forme, quelques faits courts, puis le poème.</p>
+    <h3 class="sub">Le texte, tel qu'il est lu</h3>
+    <pre class="poeme">L'auteur de ce poème est "Arthur Rimbaud".
+Le titre de ce poème est "Le Dormeur du val", il a été écrit en 1870.
+Ce texte est le texte complet de ce poème.
+Il est présenté en mode vers.
+
+"Arthur Rimbaud" est un poète français.
+"Arthur Rimbaud" est né en 1854.
+"Arthur Rimbaud" est né à Charleville.
+"Arthur Rimbaud" est mort en 1891.
+"Arthur Rimbaud" est mort à Marseille.
+"Arthur Rimbaud" avait seize ans quand il a écrit "Le Dormeur du val".
+"Le Dormeur du val" est un sonnet.
+Un sonnet est un poème de quatorze vers.
+En 1870, la France est en guerre contre la Prusse.
+Un val est une petite vallée.
+Un soldat est un homme qui fait la guerre.
+
+C’est un trou de verdure où chante une rivière
+Accrochant follement aux herbes des haillons
+D’argent ; où le soleil, de la montagne fière,
+Luit : c’est un petit val qui mousse de rayons.
+
+Un soldat jeune, bouche ouverte, tête nue,
+Et la nuque baignant dans le frais cresson bleu,
+Dort ; il est étendu dans l’herbe, sous la nue,
+Pâle dans son lit vert où la lumière pleut.
+
+Les pieds dans les glaïeuls, il dort. Souriant comme
+Sourirait un enfant malade, il fait un somme :
+Nature, berce-le chaudement : il a froid.
+
+Les parfums ne font pas frissonner sa narine ;
+Il dort dans le soleil, la main sur sa poitrine
+Tranquille. Il a deux trous rouges au côté droit.</pre>
+    <h3 class="sub">Comment Marco le lit&nbsp;: les trois lignes</h3>
+    <p>Pour chaque phrase, Marco garde trois lignes&nbsp;: la phrase lue, ce qu'il a compris, et la phrase sensible, ce que la phrase est pour lui. Tout est là, sans retouche, y compris les maladresses.</p>
     <div class="scroll">
     <table class="spec">
       <thead><tr><th scope="col">📖 lue</th><th scope="col">🧠 comprise</th><th scope="col">💗 sensible</th></tr></thead>
       <tbody>
+        <tr><td>L'auteur de ce poème est "Arthur Rimbaud".</td><td class="mono">auteur de poème est Arthur Rimbaud</td><td>—</td></tr>
+        <tr><td>Le titre de ce poème est "Le Dormeur du val", il a été écrit en 1870.</td><td class="mono">poème été écrit · titre de poème est Le Dormeur du val · poème écrit en 1870</td><td>Je lis Le Dormeur du val, un poème d'Arthur Rimbaud.</td></tr>
+        <tr><td>Ce texte est le texte complet de ce poème.</td><td class="mono">texte est texte complet de poème</td><td>—</td></tr>
+        <tr><td>Il est présenté en mode vers.</td><td class="mono">poème présenté · poème est présenté · poème présenté en mode vers</td><td>—</td></tr>
+        <tr><td>"Arthur Rimbaud" est un poète français.</td><td class="mono">Rimbaud est poète</td><td>—</td></tr>
+        <tr><td>"Arthur Rimbaud" est né en 1854.</td><td class="mono">Rimbaud né · Arthur Rimbaud est né · Arthur Rimbaud né en 1854</td><td>—</td></tr>
+        <tr><td>"Arthur Rimbaud" est né à Charleville.</td><td class="mono">Rimbaud né · Arthur Rimbaud né à Charleville</td><td>—</td></tr>
+        <tr><td>"Arthur Rimbaud" est mort en 1891.</td><td class="mono">Rimbaud mort · Arthur Rimbaud est mort · Arthur Rimbaud mort en 1891</td><td>—</td></tr>
+        <tr><td>"Arthur Rimbaud" est mort à Marseille.</td><td class="mono">Rimbaud mort · Arthur Rimbaud mort à Marseille</td><td>—</td></tr>
+        <tr><td>"Arthur Rimbaud" avait seize ans quand il a écrit "Le Dormeur du val".</td><td class="mono">Rimbaud avait ans · il écrit</td><td>—</td></tr>
+        <tr><td>"Le Dormeur du val" est un sonnet.</td><td class="mono">Le Dormeur du val est sonnet</td><td>—</td></tr>
+        <tr><td>Un sonnet est un poème de quatorze vers.</td><td class="mono">sonnet est poème</td><td>—</td></tr>
+        <tr><td>En 1870, la France est en guerre contre la Prusse.</td><td class="mono">France est · France est en guerre contre Prusse</td><td>—</td></tr>
+        <tr><td>Un val est une petite vallée.</td><td class="mono">val est vallée</td><td>—</td></tr>
+        <tr><td>Un soldat est un homme qui fait la guerre.</td><td class="mono">homme fait guerre · soldat est homme qui fait guerre contre Prusse</td><td>—</td></tr>
+        <tr><td>C'est un trou de verdure où chante une rivière Accrochant follement aux herbes des haillons D'argent&nbsp;; où le soleil, de la montagne fière, Luit&nbsp;: c'est un petit val qui mousse de rayons.</td><td class="mono">val mousse rayons · rivière Accrochant herbes · soleil Luit · cela C'est trou · cela c'est val · herbes des haillons D' argent · rivière chante</td><td>La rivière chante.</td></tr>
+        <tr><td>Un soldat jeune, bouche ouverte, tête nue, Et la nuque baignant dans le frais cresson bleu, Dort&nbsp;; il est étendu dans l'herbe, sous la nue, Pâle dans son lit vert où la lumière pleut.</td><td class="mono">soldat étendu · soldat Dort · soldat est étendu · nuque baignant dans frais cresson bleu · bouche appartient soldat · soldat est dans herbe · lumière pleut · soldat étendu dans herbe · tête appartient soldat · soldat est sous nue · nuque baignant · soldat étendu sous nue</td><td>Le soldat est étendu. Le soldat est dans l'herbe. La lumière pleut. Le soldat est sous la nue.</td></tr>
         <tr><td>Les pieds dans les glaïeuls, il dort.</td><td class="mono">soldat dort · pieds appartient soldat</td><td>Le soldat dort.</td></tr>
-        <tr><td>Un soldat jeune, bouche ouverte, tête nue, […] Dort&nbsp;; il est étendu dans l'herbe, sous la nue, […] où la lumière pleut.</td><td class="mono">soldat dort · soldat est dans herbe · tête appartient soldat · soldat est sous nue</td><td>Le soldat est étendu. Le soldat est dans l'herbe. La lumière pleut. Le soldat est sous la nue.</td></tr>
-        <tr><td>Souriant comme / Sourirait un enfant malade, il fait un somme&nbsp;: / Nature, berce-le chaudement&nbsp;: il a froid.</td><td class="mono">soldat fait somme · soldat a froid</td><td>Le soldat fait un somme. Le soldat a froid.</td></tr>
-        <tr><td>Les parfums ne font pas frissonner sa narine&nbsp;; / Il dort dans le soleil, la main sur sa poitrine / Tranquille.</td><td class="mono">soldat dort dans soleil · main appartient soldat</td><td>Le soldat dort dans le soleil. Les parfums ne font pas.</td></tr>
+        <tr><td>Souriant comme Sourirait un enfant malade, il fait un somme&nbsp;: Nature, berce-le chaudement&nbsp;: il a froid.</td><td class="mono">soldat fait somme · somme berce · soldat a froid</td><td>Le soldat fait un somme. Le soldat a froid.</td></tr>
+        <tr><td>Les parfums ne font pas frissonner sa narine&nbsp;; Il dort dans le soleil, la main sur sa poitrine Tranquille.</td><td class="mono">soldat dort · narine appartient soldat · soldat dort dans soleil · main appartient soldat</td><td>Le soldat dort dans le soleil. Les parfums ne font pas.</td></tr>
         <tr><td>Il a deux trous rouges au côté droit.</td><td class="mono">soldat a trous</td><td>Le soldat a les trous. Le soldat est mort.</td></tr>
       </tbody>
     </table>
     </div>
-    <p>Personne n'a écrit «&nbsp;le soldat est mort&nbsp;» dans le poème&nbsp;: Marco le tient des deux trous rouges. Puis le professeur l'interroge&nbsp;:</p>
+    <p>Personne n'a écrit «&nbsp;le soldat est mort&nbsp;» dans le poème&nbsp;: Marco le tient des deux trous rouges.</p>
+    <h3 class="sub">Le cours&nbsp;: le professeur MAA et son élève MAD</h3>
+    <p>Voici la leçon entière, comme elle s'est passée dans la salle du professeur&nbsp;: l'accueil, la lecture, puis les dix questions.</p>
     <div class="term-bar">
       <span class="t">Console 5250 · la salle du professeur</span>
     </div>
     <div class="term" aria-live="off">
+      <div class="ln u">Bonjour Marco. Je suis ton professeur.</div>
+      <div class="ln m">bonjour José</div>
+      <div class="ln gap"></div>
+      <div class="ln u">Aujourd'hui, je vais te donner des documents à lire. Il y a des textes complets et des résumés.</div>
+      <div class="ln m">lire quoi&nbsp;?</div>
+      <div class="ln gap"></div>
+      <div class="ln u">Je vais te les donner un par un. Lis chaque document avec attention. Quand tu les auras tous lus, je te poserai des questions.</div>
+      <div class="ln m">lire quoi&nbsp;?</div>
+      <div class="ln gap"></div>
+      <div class="ln u">Voici le premier document.</div>
+      <div class="ln m">lire quoi&nbsp;?</div>
+      <div class="ln gap"></div>
+      <div class="ln u">Maintenant tu vas lire un poème d'Arthur Rimbaud intitulé "Le Dormeur du val". C'est le texte complet.</div>
+      <div class="ln m">Maintenant tu vas lire un poème d'Arthur Rimbaud intitulé Le Dormeur du val, je le note.</div>
+      <div class="ln gap"></div>
+      <div class="ln tr">[Marco lit le document&nbsp;: 21 phrases, 14 secondes]</div>
+      <div class="ln gap"></div>
+      <div class="ln u">Tu as fini de lire, Marco. Maintenant, je vais te poser des questions sur ces documents.</div>
+      <div class="ln m">lire quoi&nbsp;?</div>
+      <div class="ln gap"></div>
+      <div class="ln u">Réponds par oui, par non, ou par je ne sais pas.</div>
+      <div class="ln m">lire quoi&nbsp;?</div>
+      <div class="ln gap"></div>
+      <div class="ln u">Voici des questions sur le document 1.</div>
+      <div class="ln gap"></div>
       <div class="ln u">Le poème a-t-il été écrit par Victor Hugo&nbsp;?</div>
       <div class="ln m">Non, l'auteur est Arthur Rimbaud.</div>
       <div class="ln tr">juste</div>
@@ -788,8 +872,8 @@ footer {
       <div class="ln m">8 justes sur 10.</div>
       <div class="status"><span>F3=Quitter</span><span>F5=Rafraîchir</span><span>F12=Annuler</span></div>
     </div>
-    <p>Les deux fautes sont honnêtes&nbsp;: «&nbsp;un soldat jeune&nbsp;» n'est pas encore relu comme un âge, et «&nbsp;tête nue&nbsp;» n'est pas encore relu comme «&nbsp;sans casque&nbsp;». De même, la négation de «&nbsp;ne font pas frissonner&nbsp;» perd sa fin. C'est le travail des prochaines leçons.</p>
-    <p class="note">Les fichiers&nbsp;: programme du 18/12/2026, 11&nbsp;h&nbsp;27, avec la mise à jour de 11&nbsp;h&nbsp;40&nbsp;; cerveau neuf&nbsp;; salle du professeur, document 1 du dossier 3lignes et ses dix questions.</p>
+    <p>Les fautes sont honnêtes. «&nbsp;Un soldat jeune&nbsp;» n'est pas encore relu comme un âge, et «&nbsp;tête nue&nbsp;» pas encore comme «&nbsp;sans casque&nbsp;». La négation de «&nbsp;ne font pas frissonner&nbsp;» perd sa fin, et «&nbsp;un homme qui fait la guerre&nbsp;» garde à tort «&nbsp;contre la Prusse&nbsp;» de la phrase d'avant. Aux consignes du professeur, Marco répond «&nbsp;lire quoi&nbsp;?&nbsp;»&nbsp;: il ne sait pas encore qu'une consigne n'attend pas de réponse. C'est le travail des prochaines leçons.</p>
+    <p class="note">Les fichiers&nbsp;: programme du 18/12/2026, 11 h 27, avec la mise à jour de 11 h 40&nbsp;; cerveau neuf&nbsp;; salle du professeur, document 1 du dossier 3lignes et ses dix questions. Leçon jouée en 1 min 12 s.</p>
   </div>
 </section>
 
