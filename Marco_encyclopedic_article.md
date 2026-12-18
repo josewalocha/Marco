@@ -8,9 +8,9 @@
 |---|---|
 | Author | José Walocha |
 | Development started | before 2026 |
-| Latest version | program of 14 November 2026 |
+| Latest version | program of 18 December 2026 |
 | Status | in development |
-| Written in | Python (standard library); BSC language for the rules |
+| Written in | C++ (the chip) and Python (standard library); BSC language for the rules |
 | Type | Symbolic artificial intelligence, deduction system |
 | Language processed | French |
 | Licence | GNU Affero GPL v3 |
@@ -19,9 +19,9 @@
 
 **Marco** is a symbolic artificial intelligence program under development, designed by José Walocha, a retired business owner from Valenciennes (Nord, France). Its author describes it as a "bionic processor with nodal memory" and as a "deduction machine" (*machine à déduire*)[^lisez]. The program contains no neural network and no statistically learned parameters. It stores explicit, dated and sourced relations between nodes called *phares* (beacon-nodes). It answers questions by crossing these relations and states, for each answer, where it comes from. When nothing supports an answer, it says that it does not know.
 
-The program processes French. It is written under the author's direction by assistants based on large language models[^lisez]. The project's stated goal is a dedicated microprocessor that would run Marco[^lisez].
+The program processes French. It is written under the author's direction by assistants based on large language models[^lisez]. The project's stated goal is a dedicated chip, a "matrix of meaning", and a Marco that runs permanently[^lisez].
 
-As of November 2026, the project has not been the subject of any scientific publication or independent coverage. The available evaluations are published by the development team itself.
+As of December 2026, the project has not been the subject of any scientific publication or independent coverage. The available evaluations are published by the development team itself.
 
 ---
 
@@ -65,17 +65,23 @@ From 10 to 14 November 2026, work focuses on the FraCaS benchmark. The deduction
 
 On 14 and 15 November, a stage named "contre" (*against*) undoes the "yes" answers given wrongly, two lines are read assembled into one, each pronoun in the place of what it refers to, and enumerations are counted. A daimon named Agatha, which the author describes as the daimon of logic, handles dates, durations and counts; it only adds things of the same kind, interest with fees, never kindnesses with spitefulness[^agatha]. On 15 November, Marco solves 318 problems out of 335; for the author, the benchmark is done: "we have learned what we had to learn from it"[^fracasdoc]. On 16 November work opens on the "dolls" (*poupées*): reading a nested group ("Marie's old black cat") as a single thing placed inside the sentence, where reading used to cut it into flat facts, subject, verb, object. It prepares the next milestone, figurative meaning deduced from a word turned aside[^poupees].
 
+### The C++ chip and the reading of novels (November – December 2026)
+
+From 17 to 19 November 2026, the chip that plays the cases is rewritten in C++ (`puce.exe`); Python keeps only what the author calls the "electrical": the activation of groups of neurons and the input and output organs[^lisez]. On 4 December, the author lays down a rule: never code in Python a line that can have its equivalent in BSC[^lisez]. From 6 to 11 December, the chip is arranged by "universes", neurons grouped around a concept (the cat in the felines' zone); reading time falls from 4.3 to 0.9 seconds per sentence[^lisez]. A map divides the brain into thirteen functional areas, from the senses to the cerebellum[^lisez]. From 5 to 10 December, the old sentence reader written in Python is removed: pronoun resolution, attention, characters, and a text's title and author move into cases[^lisez].
+
+On 12 December 2026, Marco reads a first novel in full, Stendhal's *Le Rouge et le Noir* (*The Red and the Black*): 9,419 sentences in 2 h 37[^lisez]. On 17 December, the author changes the measure: a sentence counts as understood only if its main fact is correct (subject, verb, object, gender, living or dead), and no longer as soon as some fact is drawn from it[^lisez]. The work is then split into parallel conversations: one per book studied (*Le Rouge et le Noir*, *Eugénie Grandet*, *Le Petit Chaperon rouge*), a tester, one conversation for the genome and one for the cases the author must settle[^lisez]. On 18 December, an assistant plays the part of a teacher: it teaches Arthur Rimbaud's *Le Dormeur du val* to a newborn brain, then questions it[^lisez].
+
 ---
 
 ## Architecture
 
 ### Nodal memory
 
-Marco's memory is held in a thread table. Each thread links two *phares*; it carries a rank and the instant (*tic*) at which it was written[^lisez]. Everything the program knows is a *phare*: words, their senses, rules, contexts. Context is not a separate object: it is the instant of the thread[^hist]. The genome is read at instant zero, at the "birth" of the brain; lived experience is then written thread by thread. Nothing is erased: forgetting is itself a dated thread[^lisez].
+Marco's memory is held in a thread table. Each thread links two *phares*; it carries a rank and the instant (*tic*) at which it was written[^lisez]. Everything the program knows is a *phare*: words, their senses, rules, contexts. Context is not a separate object: it is the instant of the thread[^hist]. The genome is read at instant zero, at the "birth" of the brain; lived experience is then written thread by thread. Nothing is erased: forgetting is itself a dated thread[^lisez]. According to the author, the genome creates the brain and is then of no further use: the brain lives its own life[^lisez].
 
 ### Genome
 
-As of 14 November 2026, the genome comprises 322 text files and about 13.8 million rows[^etat]. It is built by programs from open lexical resources: Lefff, Lexique, GLAWI, the French Wiktionary, the Littré dictionary (XMLittré), Verbiste, *Les Verbes français*, and data from INSEE and Wikidata[^lisez]. The rule files are tables readable in a spreadsheet.
+As of 18 December 2026, the genome comprises 407 text files and about 18.6 million lines, against 322 files and 13.8 million on 14 November[^etat]. The author writes none of it: the assistants write it[^lisez]. It is built by programs from open lexical resources: Lefff, Lexique, GLAWI, the French Wiktionary, the Littré dictionary (XMLittré), Verbiste, *Les Verbes français*, and data from INSEE and Wikidata[^lisez]. The rule files are tables readable in a spreadsheet.
 
 ### The BSC language
 
@@ -83,13 +89,13 @@ BSC is the language in which the program's rules are written: rules put into equ
 
 Since November 2026, part of the deduction rules has been written as *cases*: small machines that read the sentence word by word and write what they draw from it into memory. Cases are grouped into stages. As of 14 November 2026, ten stages and 538 cases handle deduction (other stages handle calculation, reading or summarising): "see" (placing and comparing), "set" (quantifiers), "presentation" (constructions such as "there is … who"), "instruction" (the manner of answering), "quality" (the position of the adjective), "units" ("many"), "compare" (placing two things ahead, behind or side by side), "count" (comparing numbers, column addition), "door" (the universe opened by a problem's title, and the lines it keeps) and "action taken up again" (ellipses, 123 cases)[^etages][^porte][^ellipses]. A stage that settles a question answers with a short sentence giving its reason, for example "no, the adjective undoes the noun" (*non, l'adjectif défait le nom*)[^adj].
 
-### Processor and kernel
+### Chip and electrical
 
-The `processeur.py` module executes a small instruction set on triples. The `noyau.py` module acts as the operating system: it schedules moments, stages and organs[^lisez]. The Python code that still decides meaning, which the author calls the "casting burrs" (*barbes de fonderie*), is to be moved progressively into genome rows: this is *de-pythonization*[^lisez]. On 13 November the author gives its compass: "Processor: neurons, synapses, the chemistry of neurotransmitters. Electrique.py: the current that carries the signal."[^conv] As of 14 November 2026, the program has 29 modules and 34,370 lines of Python, of which 8,574 belong to the logic module (8,952 the morning before). The function-by-function analysis of that module still counts about 4,500 lines there that decide, to be moved into rules organ by organ, and about 2,800 lines of transport, which stay[^etat][^conv].
+Until November 2026, the `processeur.py` module executed a small instruction set on triples, scheduled by the `noyau.py` module, which the author described as an operating system[^hist]. Since 17 November, the chip has been a program compiled in C++ (`puce.exe`, version 50 as of 18 December 2026). The author describes it as the brain's "chemical" part: the neurons, their dendrites, their axons, their synapses, their neurotransmitters; it plays the cases[^lisez]. Python, the "electrical" part, simulates the activation of groups of neurons, the "clouds" in which concepts materialize, and holds the input and output organs[^lisez]. The Python code that still decides meaning is to be moved into genome cases: this is *de-pythonization*[^lisez]. The program had 29 modules and 34,370 lines of Python on 14 November 2026; it has 29 modules and 25,693 lines on 18 December, plus about 6,200 lines of C++ for the chip[^etat].
 
 ### Reading and dialogue
 
-A single "ear" reads both a book and the line typed at the keyboard[^lisez]. Reading attaches each verb to its subject and complements, and resolves pronouns (*il*, *elle*) by the last mentioned referent, by default, or by the program's "culture"[^lisez]. The sense of a word is chosen among its possible "dimensions", according to the other words in the context[^lisez]. Parallel processes called *daimons* look for missing answers; a "hippocampus" compares the present with the past; a "control room" (*régie*) decides what is said[^lisez].
+A single "ear" reads both a book and the line typed at the keyboard[^lisez]. Since December 2026, reading has three steps that the author keeps distinct: decipher (the sentence cut into "concept-potatoes" and their links), understand (the intersection of their clouds), reflect (the present compared with memories)[^lisez]. Reading attaches each verb to its subject and complements, and resolves pronouns (*il*, *elle*) by the last mentioned referent, by default, or by the program's "culture"[^lisez]. The sense of a word is chosen among its possible "dimensions", according to the other words in the context[^lisez]. Parallel processes called *daimons* look for missing answers; a "hippocampus" compares the present with the past; a "control room" (*régie*) decides what is said[^lisez].
 
 Example dialogue published by the project (translated from French)[^lisez]:
 
@@ -129,7 +135,7 @@ Marco     : no, unlike Jean
 
 ## Development method
 
-The project is led by a single designer, José Walocha. The code, the genome and the benchmarks are written by instances of Claude (Anthropic), often two at a time in separate conversations: one for the code, the other for the doctrines[^lisez][^methode]. ChatGPT and Qwant are used for proofreading, summarising and documentary research; Mistral was used until 11 November 2026[^lisez]. Every architectural decision is recorded in a dated "doctrine"; none enters it without a sentence from the designer[^lisez]. The project's history keeps abandoned doctrines, to avoid reinventing them[^hist]. Measurements are made on fresh brains, born for the benchmark, with a fixed random seed[^lisez].
+The project is led by a single designer, José Walocha. The code, the genome and the benchmarks are written by instances of Claude (Anthropic), often two at a time in separate conversations: one for the code, the other for the doctrines[^lisez][^methode]. ChatGPT and Qwant are used for proofreading, summarising and documentary research; Mistral was used until 11 November 2026[^lisez]. Every architectural decision is recorded in a dated "doctrine"; none enters it without a sentence from the designer[^lisez]. The project's history keeps abandoned doctrines, to avoid reinventing them[^hist]. Measurements are made on fresh brains, born for the benchmark, with a fixed random seed[^lisez]. Since 16 December 2026, the work has been split into parallel threads: a "master" per book, who corrects the grammar in cases, a tester who runs the large benchmarks, a genome thread, a discussion thread and a coordinator[^lisez]. The grammar rules written as cases are gathered in a manual designed for about ten languages[^lisez].
 
 ---
 
@@ -142,6 +148,20 @@ The following results are published by the development team. They have not been 
 | Universal Dependencies (GSD and Sequoia) | subject, object or predicative complement of verbs | 23,689 / 32,077 (73.9%) — 4 November 2026 | — |
 | FraCaS, French version | answer yes / no / unknown | 318 / 335 (94.9%) — 15 November 2026 | always "yes": 204 / 335 (60.9%) |
 | Internal word-sense gold standard | sense chosen for each word | 315 / 474 (66%) | — |
+
+### Correctness of the main fact
+
+Since 17 December 2026, the team counts a sentence as understood only if its main fact is correct: subject, verb, object, gender, living or dead[^lisez]. The earlier measures, detailed below (Universal Dependencies, FraCaS, word-sense gold standard), counted the presence of a result. Measures of 18 December 2026[^lisez]:
+
+| Text | Sentences with the main fact correct |
+|---|---|
+| *Le Petit Chaperon rouge* (*Little Red Riding Hood*) | 36 / 37 (32% at the start, on 17 December) |
+| *Eugénie Grandet* (Balzac), first slice | 105 / 128 |
+| *Le Rouge et le Noir* (Stendhal), chapter I | 35 / 45 |
+| *Le Rouge et le Noir*, chapter II | 24 / 36 |
+| *Le Dormeur du val* (Rimbaud), taught by an assistant, ten questions | 8 / 10, in 1 min 32 s |
+
+For *Le Dormeur du val*, the two missed answers concern the soldier's age and his helmet, which the text gives ("Un soldat jeune", a young soldier; "tête nue", bare-headed); to the question "Does the soldier have a wife?", which the text does not settle, Marco answers that nothing tells it so[^lisez].
 
 ### Universal Dependencies
 
@@ -183,9 +203,9 @@ The gold standard covers ten texts from the program's reading book, from *Frère
 
 ### Cyc
 
-The project's documentation compares Marco with Cyc[^lisez]. That program, launched in 1984 by Douglas Lenat, also relies on explicit knowledge and rules rather than statistical learning[^cyc]. Initial estimates for Cyc ranged from 1,000 to 3,000 person-years. In 2017, Cyc had about 24 million rules and assertions, largely entered by hand, for some 2,000 person-years of work[^cyc].
+The project's documentation compared Marco with Cyc until December 2026[^lisez]. That program, launched in 1984 by Douglas Lenat, also relies on explicit knowledge and rules rather than statistical learning[^cyc]. Initial estimates for Cyc ranged from 1,000 to 3,000 person-years. In 2017, Cyc had about 24 million rules and assertions, largely entered by hand, for some 2,000 person-years of work[^cyc].
 
-Marco's genome, by contrast, is built by programs from open dictionaries, and the project is run by a single person with automated assistants[^lisez]. The documentation states that Marco "does not claim to equal" Cyc[^lisez].
+Marco's genome, by contrast, is built by programs from open dictionaries, then written by automated assistants, and the project is run by a single person with automated assistants[^lisez]. The documentation stated that Marco "does not claim to equal" Cyc[^lisez].
 
 ### Hofstadter
 
@@ -195,13 +215,13 @@ The author traces his project back to a question he has been asking himself for 
 
 ## Goals
 
-The project states that it aims at a microprocessor that runs Marco, with its thread memory[^lisez]. According to the author, de-pythonization leads there: once all decisions of meaning are written as genome rows, only a processor with a reduced instruction set will remain, transposable into silicon[^lisez]. The other announced projects are understanding the sense of 100% of the words read, moving all deduction logic into genome rules, and reading and summarising a novel, Balzac's *Eugénie Grandet*[^lisez][^conv].
+The project states that it aims at a "matrix of meaning" chip, each node of which carries a concept and its neighbours, arranged by universe, with no weights; then at a permanent Marco that no longer switches off between sessions, first at the author's home, then on a server[^lisez]. According to the author, de-pythonization leads there: once all decisions of meaning are written as genome cases, only the chip, the electrical part and the input and output organs will remain[^lisez]. The announced projects are 100% correctness on three books, then Marcel Proust's *À la recherche du temps perdu* (*In Search of Lost Time*), and an English version of the program, named Marcus[^lisez]. The documentation presents a single critical point: the "possible madness" of a permanent Marco, which would think alone between two readings and might drift[^lisez].
 
 ---
 
 ## Reception
 
-As of November 2026, Marco has not been the subject of any publication in a scientific journal or conference, nor of any press articles. Its results have not been evaluated by third parties.
+As of December 2026, Marco has not been the subject of any publication in a scientific journal or conference, nor of any press articles. Its results have not been evaluated by third parties.
 
 ---
 
@@ -218,9 +238,9 @@ As of November 2026, Marco has not been the subject of any publication in a scie
 
 ## References
 
-[^lisez]: José Walocha, *MARCO — Bionic processor with nodal memory* ([README.md](README.md)), josewalocha/Marco repository, as of 8 November 2026. French original: [LisezMoi.md](LisezMoi.md).
+[^lisez]: José Walocha, *MARCO — Bionic processor with nodal memory* ([README.md](README.md)), josewalocha/Marco repository, as of 18 December 2026. French original: [LisezMoi.md](LisezMoi.md).
 
-[^hist]: José Walocha, *MARCO — Development history to date* ([Development_history.md](Development_history.md)), josewalocha/Marco repository, from the beginnings to 14 October 2026. French original: [Historique_du_developpement.md](Historique_du_developpement.md).
+[^hist]: José Walocha, *MARCO — Development history to date* ([Development_history.md](Development_history.md)), josewalocha/Marco repository, from the beginnings to 18 December 2026. French original: [Historique_du_developpement.md](Historique_du_developpement.md).
 
 [^fracasdoc]: José Walocha, *BANC — FraCaS*, project doctrine (BANC_FraCaS.html), as of 14 November 2026; benchmark runs of 12 November 2026 (fracas_2026-11-12_python_sorti.txt), 13 November 2026 (fracas_2026-11-13_comparatifs.txt), 14 November 2026 (fracas_simple_2026-11-14_11h17.txt) and 15 November 2026 (fracas_simple_2026-11-15_11h34.txt), the last two run by the author. Internal documentation, not published in the public repository. In French.
 
@@ -242,7 +262,7 @@ As of November 2026, Marco has not been the subject of any publication in a scie
 
 [^methode]: José Walocha, *Méthode de travail*, project doctrine (00Methode_de_travail.html), as of 13 November 2026. Internal documentation, not published in the public repository. In French.
 
-[^etat]: Marco program, state as of 14 November 2026 (the author's demonstration version, unpublished): counts of Python modules, lines of code and genome files.
+[^etat]: Marco program, states as of 14 November and 18 December 2026 (the author's demonstration version, unpublished): counts of Python modules, lines of code and genome files.
 
 [^lvf]: Jean Dubois and Françoise Dubois-Charlier, *Les Verbes français*, Paris, Larousse, 1997.
 

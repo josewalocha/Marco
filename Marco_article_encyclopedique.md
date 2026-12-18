@@ -6,9 +6,9 @@
 |---|---|
 | Auteur | José Walocha |
 | Début du développement | avant 2026 |
-| Dernière version | programme du 14 novembre 2026 |
+| Dernière version | programme du 18 décembre 2026 |
 | État | en développement |
-| Écrit en | Python (bibliothèque standard) ; langage BSC pour les règles |
+| Écrit en | C++ (la puce) et Python (bibliothèque standard) ; langage BSC pour les règles |
 | Type | Intelligence artificielle symbolique, système de déduction |
 | Langue traitée | Français |
 | Licence | GNU Affero GPL v3 |
@@ -17,9 +17,9 @@
 
 **Marco** est un programme d'intelligence artificielle symbolique en cours de développement, conçu par José Walocha, chef d'entreprise retraité de Valenciennes (Nord). Son auteur le présente comme un « processeur bionique à mémoire nodale » et comme une « machine à déduire »[^lisez]. Le programme ne comporte ni réseau de neurones ni paramètres appris par statistique. Il conserve des relations explicites, datées et sourcées, entre des nœuds appelés *phares*. Il répond aux questions en croisant ces relations et indique pour chaque réponse d'où elle provient. Quand rien ne tient une réponse, il dit qu'il ne sait pas.
 
-Le programme traite le français. Il est écrit sous la direction de l'auteur par des assistants fondés sur de grands modèles de langage[^lisez]. L'objectif déclaré du projet est un microprocesseur dédié qui exécuterait Marco[^lisez].
+Le programme traite le français. Il est écrit sous la direction de l'auteur par des assistants fondés sur de grands modèles de langage[^lisez]. L'objectif déclaré du projet est une puce dédiée, une « matrice du sens », et un Marco qui fonctionne en permanence[^lisez].
 
-En novembre 2026, le projet n'a fait l'objet d'aucune publication scientifique ni d'aucune couverture indépendante. Les évaluations disponibles sont publiées par l'équipe de développement elle-même.
+En décembre 2026, le projet n'a fait l'objet d'aucune publication scientifique ni d'aucune couverture indépendante. Les évaluations disponibles sont publiées par l'équipe de développement elle-même.
 
 ---
 
@@ -63,17 +63,23 @@ Du 10 au 14 novembre 2026, le travail porte sur le banc FraCaS. La logique de d�
 
 Les 14 et 15 novembre, un étage nommé « contre » défait les « oui » donnés à tort, deux lignes se lisent assemblées en une, chaque pronom à la place de ce qu'il reprend, et les dénombrements se comptent. Un daimon nommé Agatha, que l'auteur décrit comme le daimon de la logique, tient les dates, les durées et les comptes ; il n'additionne que des choses de même sorte, des intérêts avec des frais, jamais des gentillesses avec des méchancetés[^agatha]. Le 15 novembre, Marco résout 318 problèmes sur 335 ; pour l'auteur, le banc est plié : « on a appris ce que l'on devait en apprendre »[^fracasdoc]. Le 16 novembre s'ouvre le chantier des « poupées » : lire un groupe emboîté (« le vieux chat noir de Marie ») comme une seule chose rangée dans la phrase, là où la lecture le découpait en faits à plat, sujet, verbe, objet. Il prépare le jalon suivant, le sens figuré déduit d'un mot détourné[^poupees].
 
+### La puce en C++ et la lecture de romans (novembre – décembre 2026)
+
+Du 17 au 19 novembre 2026, la puce qui joue les cas est réécrite en C++ (`puce.exe`) ; le Python ne garde que ce que l'auteur appelle l'« électrique » : l'activation des groupes de neurones et les organes d'entrée et de sortie[^lisez]. Le 4 décembre, l'auteur pose une règle : ne jamais coder en Python une ligne qui peut avoir son équivalent en BSC[^lisez]. Du 6 au 11 décembre, la puce est rangée par « univers », les neurones regroupés autour d'un concept (le chat dans la zone des félins) ; le temps de lecture passe de 4,3 à 0,9 seconde par phrase[^lisez]. Une carte découpe le cerveau en treize aires fonctionnelles, des sens au cervelet[^lisez]. Du 5 au 10 décembre, l'ancien lecteur de phrases écrit en Python est retiré : la résolution des pronoms, l'attention, les personnages, le titre et l'auteur d'un texte passent en cas[^lisez].
+
+Le 12 décembre 2026, Marco lit en entier un premier roman, *Le Rouge et le Noir* de Stendhal : 9 419 phrases en 2 h 37[^lisez]. Le 17 décembre, l'auteur change la mesure : une phrase n'est comptée comprise que si son fait principal est juste (sujet, verbe, objet, genre, vivant ou mort), et non plus dès qu'un fait en est tiré[^lisez]. Le travail est alors réparti en conversations parallèles : une par livre étudié (*Le Rouge et le Noir*, *Eugénie Grandet*, *Le Petit Chaperon rouge*), un testeur, une conversation pour le génome et une pour les cas que l'auteur doit trancher[^lisez]. Le 18 décembre, un assistant joue le rôle d'un professeur : il enseigne *Le Dormeur du val* d'Arthur Rimbaud à un cerveau neuf, puis l'interroge[^lisez].
+
 ---
 
 ## Architecture
 
 ### Mémoire nodale
 
-La mémoire de Marco tient dans une table de fils. Chaque fil relie deux phares ; il porte un rang et l'instant (*tic*) où il a été écrit[^lisez]. Tout ce que le programme sait est phare : les mots, leurs sens, les règles, les contextes. Le contexte n'est pas un objet à part : c'est l'instant du fil[^hist]. Le génome est lu à l'instant zéro, à la « naissance » du cerveau ; le vécu s'écrit ensuite, fil après fil. Rien n'est effacé : l'oubli est lui-même un fil daté[^lisez].
+La mémoire de Marco tient dans une table de fils. Chaque fil relie deux phares ; il porte un rang et l'instant (*tic*) où il a été écrit[^lisez]. Tout ce que le programme sait est phare : les mots, leurs sens, les règles, les contextes. Le contexte n'est pas un objet à part : c'est l'instant du fil[^hist]. Le génome est lu à l'instant zéro, à la « naissance » du cerveau ; le vécu s'écrit ensuite, fil après fil. Rien n'est effacé : l'oubli est lui-même un fil daté[^lisez]. Selon l'auteur, le génome crée le cerveau, puis n'a plus d'utilité : le cerveau vit sa vie[^lisez].
 
 ### Génome
 
-Le génome compte 322 fichiers texte et environ 13,8 millions de rangées au 14 novembre 2026[^etat]. Il est construit par des programmes à partir de ressources lexicales ouvertes : Lefff, Lexique, GLAWI, le Wiktionnaire, le Littré (XMLittré), Verbiste, *Les Verbes français*, des données de l'INSEE et de Wikidata[^lisez]. Les fichiers de règles sont des tableaux lisibles dans un tableur.
+Le génome compte 407 fichiers texte et environ 18,6 millions de lignes au 18 décembre 2026, contre 322 fichiers et 13,8 millions au 14 novembre[^etat]. L'auteur n'en écrit aucune ligne : ce sont les assistants qui l'écrivent[^lisez]. Il est construit par des programmes à partir de ressources lexicales ouvertes : Lefff, Lexique, GLAWI, le Wiktionnaire, le Littré (XMLittré), Verbiste, *Les Verbes français*, des données de l'INSEE et de Wikidata[^lisez]. Les fichiers de règles sont des tableaux lisibles dans un tableur.
 
 ### Le langage BSC
 
@@ -81,13 +87,13 @@ Le BSC est le langage dans lequel sont écrites les règles du programme : des r
 
 Depuis novembre 2026, une partie des règles de déduction est écrite en *cas* : de petites machines qui lisent la phrase mot à mot et écrivent ce qu'elles en tirent dans la mémoire. Les cas sont regroupés en étages. Au 14 novembre 2026, dix étages et 538 cas tiennent la déduction (d'autres étages tiennent le calcul, la lecture ou le résumé) : « voir » (placer et comparer), « ensemble » (les quantificateurs), « présentation » (les tournures comme « il y a … qui »), « consigne » (la manière de répondre), « qualité » (la place de l'adjectif), « unités » (« beaucoup »), « comparer » (placer deux choses devant, derrière ou côte à côte), « compter » (comparer des nombres, l'addition en colonne), « porte » (l'univers qu'ouvre le titre d'un problème, et les lignes qu'il garde) et « action reprise » (les ellipses, 123 cas)[^etages][^porte][^ellipses]. Un étage qui tranche une question répond par une phrase brève qui donne sa raison, par exemple « non, l'adjectif défait le nom »[^adj].
 
-### Processeur et noyau
+### Puce et électrique
 
-Le module `processeur.py` exécute un petit jeu d'instructions sur des triplets. Le module `noyau.py` joue le rôle de système d'exploitation : il ordonnance les moments, les étages et les organes[^lisez]. Le code Python qui décide encore du sens, et que l'auteur appelle les « barbes de fonderie », doit passer progressivement en lignes du génome : c'est la *dépythonisation*[^lisez]. L'auteur en donne la boussole le 13 novembre : « Processeur : neurones, synapses, chimie des neuromédiateurs. Electrique.py : le courant qui transporte le signal. »[^conv] Le programme compte 29 modules et 34 370 lignes de Python au 14 novembre 2026, dont 8 574 pour le module de la logique (8 952 la veille au matin). L'analyse de ce module, fonction par fonction, y compte encore environ 4 500 lignes qui décident, à passer en règles organe par organe, et environ 2 800 lignes de transport, qui restent[^etat][^conv].
+Jusqu'en novembre 2026, le module `processeur.py` exécutait un petit jeu d'instructions sur des triplets, ordonnancé par le module `noyau.py`, que l'auteur décrivait comme un système d'exploitation[^hist]. Depuis le 17 novembre, la puce est un programme compilé en C++ (`puce.exe`, version 50 au 18 décembre 2026). L'auteur la décrit comme le « chimique » du cerveau : les neurones, leurs dendrites, leurs axones, leurs synapses, leurs neuromédiateurs ; elle joue les cas[^lisez]. Le Python, l'« électrique », simule l'activation des groupes de neurones, les « nuages » où se matérialisent les concepts, et tient les organes d'entrée et de sortie[^lisez]. Le code Python qui décide encore du sens doit passer en cas du génome : c'est la *dépythonisation*[^lisez]. Le programme comptait 29 modules et 34 370 lignes de Python au 14 novembre 2026 ; il compte 29 modules et 25 693 lignes au 18 décembre, plus environ 6 200 lignes de C++ pour la puce[^etat].
 
 ### Lecture et dialogue
 
-Une même « oreille » lit un livre et la ligne tapée au clavier[^lisez]. La lecture rattache chaque verbe à son sujet et à ses compléments, et résout les pronoms (*il*, *elle*) par le dernier cité, par défaut ou par la « culture » du programme[^lisez]. Le sens d'un mot est choisi parmi ses « dimensions » possibles, selon les autres mots du contexte[^lisez]. Des processus parallèles, appelés *daimons*, cherchent les réponses manquantes ; un « hippocampe » compare le présent au passé ; une « régie » décide de ce qui est dit[^lisez].
+Une même « oreille » lit un livre et la ligne tapée au clavier[^lisez]. Depuis décembre 2026, la lecture se fait en trois étapes que l'auteur distingue : décrypter (la phrase coupée en « patates-concepts » et leurs liens), comprendre (l'intersection de leurs nuages), réfléchir (le présent comparé aux souvenirs)[^lisez]. La lecture rattache chaque verbe à son sujet et à ses compléments, et résout les pronoms (*il*, *elle*) par le dernier cité, par défaut ou par la « culture » du programme[^lisez]. Le sens d'un mot est choisi parmi ses « dimensions » possibles, selon les autres mots du contexte[^lisez]. Des processus parallèles, appelés *daimons*, cherchent les réponses manquantes ; un « hippocampe » compare le présent au passé ; une « régie » décide de ce qui est dit[^lisez].
 
 Exemple de dialogue publié par le projet[^lisez] :
 
@@ -127,7 +133,7 @@ Marco       : non, contrairement à Jean
 
 ## Méthode de développement
 
-Le projet est mené par un concepteur seul, José Walocha. Le code, le génome et les bancs sont écrits par des instances de Claude (Anthropic), souvent deux à la fois, dans des conversations séparées : l'une pour le code, l'autre pour les doctrines[^lisez][^methode]. ChatGPT et Qwant servent à la relecture, à la synthèse et à la recherche documentaire ; Mistral y a servi jusqu'au 11 novembre 2026[^lisez]. Chaque décision d'architecture est consignée dans une « doctrine » datée ; aucune n'y entre sans une phrase du concepteur[^lisez]. L'historique du projet garde les doctrines abandonnées, pour éviter de les réinventer[^hist]. Les mesures sont faites sur des cerveaux neufs, nés pour le banc, avec une graine aléatoire fixe[^lisez].
+Le projet est mené par un concepteur seul, José Walocha. Le code, le génome et les bancs sont écrits par des instances de Claude (Anthropic), souvent deux à la fois, dans des conversations séparées : l'une pour le code, l'autre pour les doctrines[^lisez][^methode]. ChatGPT et Qwant servent à la relecture, à la synthèse et à la recherche documentaire ; Mistral y a servi jusqu'au 11 novembre 2026[^lisez]. Chaque décision d'architecture est consignée dans une « doctrine » datée ; aucune n'y entre sans une phrase du concepteur[^lisez]. L'historique du projet garde les doctrines abandonnées, pour éviter de les réinventer[^hist]. Les mesures sont faites sur des cerveaux neufs, nés pour le banc, avec une graine aléatoire fixe[^lisez]. Depuis le 16 décembre 2026, le travail est réparti en files parallèles : un « maître » par livre, qui corrige la grammaire en cas, un testeur qui passe les gros bancs, une file pour le génome, une file de discussion et un coordinateur[^lisez]. Les règles de grammaire écrites en cas sont réunies dans un manuel, pensé pour une dizaine de langues[^lisez].
 
 ---
 
@@ -140,6 +146,20 @@ Les résultats suivants sont publiés par l'équipe de développement. Ils n'ont
 | Universal Dependencies (GSD et Sequoia) | sujet, objet ou attribut des verbes | 23 689 / 32 077 (73,9 %) — 4 novembre 2026 | — |
 | FraCaS, version française | réponse oui / non / on ne sait pas | 318 / 335 (94,9 %) — 15 novembre 2026 | toujours « oui » : 204 / 335 (60,9 %) |
 | Étalon interne du sens des mots | sens choisi pour chaque mot | 315 / 474 (66 %) | — |
+
+### Justesse du fait principal
+
+Depuis le 17 décembre 2026, l'équipe ne compte une phrase comprise que si son fait principal est juste : sujet, verbe, objet, genre, vivant ou mort[^lisez]. Les mesures antérieures, détaillées plus bas (Universal Dependencies, FraCaS, étalon du sens), comptaient la présence d'un résultat. Mesures du 18 décembre 2026[^lisez] :
+
+| Texte | Phrases au fait principal juste |
+|---|---|
+| *Le Petit Chaperon rouge* | 36 / 37 (32 % au départ, le 17 décembre) |
+| *Eugénie Grandet* (Balzac), première tranche | 105 / 128 |
+| *Le Rouge et le Noir* (Stendhal), chapitre I | 35 / 45 |
+| *Le Rouge et le Noir*, chapitre II | 24 / 36 |
+| *Le Dormeur du val* (Rimbaud), enseigné par un assistant, dix questions | 8 / 10, en 1 min 32 s |
+
+Pour *Le Dormeur du val*, les deux réponses manquées portent sur l'âge du soldat et sur son casque, que le texte donne (« Un soldat jeune », « tête nue ») ; à la question « Le soldat a-t-il une femme ? », que le texte ne tranche pas, Marco répond que rien ne le lui dit[^lisez].
 
 ### Universal Dependencies
 
@@ -181,9 +201,9 @@ L'étalon porte sur dix textes du livre de lecture du programme, de *Frère Jacq
 
 ### Cyc
 
-La documentation du projet compare Marco à Cyc[^lisez]. Ce programme, lancé en 1984 par Douglas Lenat, repose lui aussi sur des connaissances explicites et des règles plutôt que sur l'apprentissage statistique[^cyc]. Les estimations de départ pour Cyc allaient de 1 000 à 3 000 années-personnes. En 2017, Cyc comptait environ 24 millions de règles et d'assertions, saisies en grande partie à la main, pour quelque 2 000 années-personnes de travail[^cyc].
+La documentation du projet a comparé Marco à Cyc jusqu'en décembre 2026[^lisez]. Ce programme, lancé en 1984 par Douglas Lenat, repose lui aussi sur des connaissances explicites et des règles plutôt que sur l'apprentissage statistique[^cyc]. Les estimations de départ pour Cyc allaient de 1 000 à 3 000 années-personnes. En 2017, Cyc comptait environ 24 millions de règles et d'assertions, saisies en grande partie à la main, pour quelque 2 000 années-personnes de travail[^cyc].
 
-Le génome de Marco, lui, est construit par des programmes à partir de dictionnaires ouverts, et le projet est conduit par une seule personne avec des assistants automatiques[^lisez]. La documentation précise que Marco « ne prétend pas égaler » Cyc[^lisez].
+Le génome de Marco, lui, est construit par des programmes à partir de dictionnaires ouverts, puis écrit par des assistants automatiques, et le projet est conduit par une seule personne avec des assistants automatiques[^lisez]. La documentation précisait que Marco « ne prétend pas égaler » Cyc[^lisez].
 
 ### Hofstadter
 
@@ -193,13 +213,13 @@ L'auteur fait remonter son projet à une question qu'il se pose depuis quarante 
 
 ## Objectifs
 
-Le projet déclare viser un microprocesseur qui gère Marco, avec sa mémoire de fils[^lisez]. Selon l'auteur, la dépythonisation y conduit : quand toutes les décisions de sens seront écrites en lignes du génome, il ne restera qu'un processeur au jeu d'instructions réduit, transposable dans le silicium[^lisez]. Les autres chantiers annoncés sont un sens compris pour 100 % des mots lus, le passage de toute la logique de déduction en règles du génome, et la lecture et le résumé d'un roman, *Eugénie Grandet* de Balzac[^lisez][^conv].
+Le projet déclare viser une puce « matrice du sens », dont chaque nœud porte un concept et ses voisins, rangée par univers, sans poids, puis un Marco permanent qui ne s'éteint plus entre deux sessions, d'abord chez l'auteur, puis sur un serveur[^lisez]. Selon l'auteur, la dépythonisation y conduit : quand toutes les décisions de sens seront écrites en cas du génome, il ne restera que la puce, l'électrique et les organes d'entrée et de sortie[^lisez]. Les chantiers annoncés sont la justesse à 100 % sur trois livres, puis *À la recherche du temps perdu* de Marcel Proust, et une version anglaise du programme, nommée Marcus[^lisez]. La documentation présente comme seul point critique la « folie possible » d'un Marco permanent, qui penserait seul entre deux lectures et pourrait dériver[^lisez].
 
 ---
 
 ## Réception
 
-En novembre 2026, Marco n'a fait l'objet d'aucune publication dans une revue ou une conférence scientifique, ni d'articles de presse. Ses résultats n'ont pas été évalués par des tiers.
+En décembre 2026, Marco n'a fait l'objet d'aucune publication dans une revue ou une conférence scientifique, ni d'articles de presse. Ses résultats n'ont pas été évalués par des tiers.
 
 ---
 
@@ -216,9 +236,9 @@ En novembre 2026, Marco n'a fait l'objet d'aucune publication dans une revue ou 
 
 ## Références
 
-[^lisez]: José Walocha, *MARCO — Processeur bionique à mémoire nodale* ([LisezMoi.md](LisezMoi.md)), dépôt josewalocha/Marco, état du 8 novembre 2026.
+[^lisez]: José Walocha, *MARCO — Processeur bionique à mémoire nodale* ([LisezMoi.md](LisezMoi.md)), dépôt josewalocha/Marco, état du 18 décembre 2026.
 
-[^hist]: José Walocha, *MARCO — Historique du développement à ce jour* ([Historique_du_developpement.md](Historique_du_developpement.md)), dépôt josewalocha/Marco, des débuts au 14 octobre 2026.
+[^hist]: José Walocha, *MARCO — Historique du développement à ce jour* ([Historique_du_developpement.md](Historique_du_developpement.md)), dépôt josewalocha/Marco, des débuts au 18 décembre 2026.
 
 [^fracasdoc]: José Walocha, *BANC — FraCaS*, doctrine du projet (BANC_FraCaS.html), état du 14 novembre 2026 ; relevés du banc du 12 novembre 2026 (fracas_2026-11-12_python_sorti.txt), du 13 novembre 2026 (fracas_2026-11-13_comparatifs.txt), du 14 novembre 2026 (fracas_simple_2026-11-14_11h17.txt) et du 15 novembre 2026 (fracas_simple_2026-11-15_11h34.txt), ces deux derniers joués par l'auteur. Documentation interne, non publiée dans le dépôt public.
 
@@ -240,7 +260,7 @@ En novembre 2026, Marco n'a fait l'objet d'aucune publication dans une revue ou 
 
 [^methode]: José Walocha, *Méthode de travail*, doctrine du projet (00Methode_de_travail.html), état du 13 novembre 2026. Documentation interne, non publiée dans le dépôt public.
 
-[^etat]: Programme de Marco, état du 14 novembre 2026 (version de démonstration de l'auteur, non publiée) : comptes des modules Python, des lignes de code et des fichiers du génome.
+[^etat]: Programme de Marco, états du 14 novembre et du 18 décembre 2026 (version de démonstration de l'auteur, non publiée) : comptes des modules Python, des lignes de code et des fichiers du génome.
 
 [^lvf]: Jean Dubois et Françoise Dubois-Charlier, *Les Verbes français*, Paris, Larousse, 1997.
 
