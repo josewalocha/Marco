@@ -103,6 +103,8 @@ em { font-style: italic; }
 .sheet-head .brand { font-family: var(--display); font-weight: 700; font-size: 26px; letter-spacing: .12em; line-height: 1; }
 .sheet-head .kind { color: var(--muted); }
 .sheet-head .rev { text-align: right; }
+.sheet-head .rev .lng { color: var(--ink); text-decoration: none; margin-left: 14px; }
+.sheet-head .rev .lng:hover { color: var(--accent); }
 .sheet-sub {
   display: flex; flex-wrap: wrap; gap: 6px 20px;
   padding: 8px 0; border-bottom: 1px solid var(--rule);
@@ -316,7 +318,7 @@ footer {
 <header class="sheet-head">
   <div class="brand">MARCO</div>
   <div class="kind">Fiche technique</div>
-  <div class="rev">Programme du 18&nbsp;décembre&nbsp;2026</div>
+  <div class="rev"><a class="lng" href="en/" hreflang="en" lang="en">English</a> <a class="lng" href="zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></div>
 </header>
 <nav class="sheet-sub" aria-label="Sommaire">
   <a href="#modele"><b>1</b>Le neurone vivant</a>
@@ -335,8 +337,7 @@ footer {
   <a href="#equipe"><b>14</b>Équipe, méthode</a>
   <a href="#documentation"><b>15</b>Documentation</a>
   <a href="#cybersophie"><b>16</b>Cybersophie</a>
-  <a class="lang" href="en/" hreflang="en" lang="en">English</a>
-  <a class="lang" href="zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+  <span class="lang">Programme du 18&nbsp;décembre&nbsp;2026</span>
 </nav>
 
 <section class="hero" aria-labelledby="titre">
